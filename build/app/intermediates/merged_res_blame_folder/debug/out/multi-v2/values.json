@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "/Users/ibrahim/StudioProjects/Intelligent_Eye/build/app/intermediates/incremental/mergeDebugResources/merged.dir/values/values.xml",
+            "outputFile": "/Users/ibrahim/Documents/GitHub/Intelligent-Eye/build/app/intermediates/incremental/mergeDebugResources/merged.dir/values/values.xml",
             "map": [
                 {
                     "source": "/Users/ibrahim/.gradle/caches/transforms-2/files-2.1/17d44288fc2d5c595765dccbdb28c56f/material-1.1.0-alpha05/res/values/values.xml",
@@ -58,6 +58,23 @@
                         "endLines": "6235",
                         "endColumns": "24",
                         "endOffsets": "384730"
+                    }
+                },
+                {
+                    "source": "/Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/res/values/colors.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "50",
+                        "endOffsets": "101"
+                    },
+                    "to": {
+                        "startLines": "95",
+                        "startColumns": "4",
+                        "startOffsets": "5481",
+                        "endColumns": "50",
+                        "endOffsets": "5527"
                     }
                 },
                 {
@@ -152,23 +169,6 @@
                     }
                 },
                 {
-                    "source": "/Users/ibrahim/StudioProjects/Intelligent_Eye/android/app/src/main/res/values/colors.xml",
-                    "from": {
-                        "startLines": "2",
-                        "startColumns": "4",
-                        "startOffsets": "55",
-                        "endColumns": "50",
-                        "endOffsets": "101"
-                    },
-                    "to": {
-                        "startLines": "95",
-                        "startColumns": "4",
-                        "startOffsets": "5481",
-                        "endColumns": "50",
-                        "endOffsets": "5527"
-                    }
-                },
-                {
                     "source": "/Users/ibrahim/.gradle/caches/transforms-2/files-2.1/8e2414859c00c367b171ab8ab8a8c838/jetified-play-services-base-18.0.1/res/values/values.xml",
                     "from": {
                         "startLines": "4,5,6,7,8,9,10,11,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,33,46",
@@ -185,25 +185,6 @@
                         "endLines": "116,117,118,119,120,121,122,123,640,641,642,643,644,645,646,647,649,650,651,652,653,654,655,656,657,5536,6128",
                         "endColumns": "89,79,89,89,79,80,79,79,104,180,124,106,179,122,115,102,187,104,180,124,174,147,62,61,78,20,20",
                         "endOffsets": "7075,7155,7245,7335,7415,7496,7576,7656,41054,41235,41360,41467,41647,41770,41886,41989,42344,42449,42630,42755,42930,43078,43141,43203,43282,349422,378485"
-                    }
-                },
-                {
-                    "source": "/Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_inappwebview/intermediates/packaged_res/debug/values/values.xml",
-                    "from": {
-                        "startLines": "2,3,4,5,6,7,8,11,14",
-                        "startColumns": "4,4,4,4,4,4,4,4,4",
-                        "startOffsets": "55,102,153,210,259,306,353,426,502",
-                        "endLines": "2,3,4,5,6,7,10,13,21",
-                        "endColumns": "46,50,56,48,46,46,12,12,12",
-                        "endOffsets": "97,148,205,254,301,348,421,497,949"
-                    },
-                    "to": {
-                        "startLines": "627,628,629,630,631,674,703,2542,3280",
-                        "startColumns": "4,4,4,4,4,4,4,4,4",
-                        "startOffsets": "39912,39959,40010,40067,40116,45066,48273,168218,220309",
-                        "endLines": "627,628,629,630,631,674,705,2544,3287",
-                        "endColumns": "46,50,56,48,46,46,12,12,12",
-                        "endOffsets": "39954,40005,40062,40111,40158,45108,48341,168289,220756"
                     }
                 },
                 {
@@ -315,6 +296,25 @@
                     }
                 },
                 {
+                    "source": "/Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/res/values/styles.xml",
+                    "from": {
+                        "startLines": "3,16",
+                        "startColumns": "4,4",
+                        "startOffsets": "173,934",
+                        "endLines": "9,18",
+                        "endColumns": "12,12",
+                        "endOffsets": "583,1098"
+                    },
+                    "to": {
+                        "startLines": "2545,2600",
+                        "startColumns": "4,4",
+                        "startOffsets": "168294,172205",
+                        "endLines": "2551,2602",
+                        "endColumns": "12,12",
+                        "endOffsets": "168704,172369"
+                    }
+                },
+                {
                     "source": "/Users/ibrahim/.gradle/caches/transforms-2/files-2.1/34c571d62d88cfd58428841656eabc95/jetified-startup-runtime-1.0.0/res/values/values.xml",
                     "from": {
                         "startLines": "2",
@@ -351,6 +351,25 @@
                     }
                 },
                 {
+                    "source": "/Users/ibrahim/Documents/GitHub/Intelligent-Eye/build/flutter_inappwebview/intermediates/packaged_res/debug/values/values.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,11,14",
+                        "startColumns": "4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,102,153,210,259,306,353,426,502",
+                        "endLines": "2,3,4,5,6,7,10,13,21",
+                        "endColumns": "46,50,56,48,46,46,12,12,12",
+                        "endOffsets": "97,148,205,254,301,348,421,497,949"
+                    },
+                    "to": {
+                        "startLines": "627,628,629,630,631,674,703,2542,3280",
+                        "startColumns": "4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "39912,39959,40010,40067,40116,45066,48273,168218,220309",
+                        "endLines": "627,628,629,630,631,674,705,2544,3287",
+                        "endColumns": "46,50,56,48,46,46,12,12,12",
+                        "endOffsets": "39954,40005,40062,40111,40158,45108,48341,168289,220756"
+                    }
+                },
+                {
                     "source": "/Users/ibrahim/.gradle/caches/transforms-2/files-2.1/a909085d738da3da2700d0e086a9a7f8/lifecycle-runtime-2.4.0/res/values/values.xml",
                     "from": {
                         "startLines": "2",
@@ -365,6 +384,23 @@
                         "startOffsets": "36714",
                         "endColumns": "42",
                         "endOffsets": "36752"
+                    }
+                },
+                {
+                    "source": "/Users/ibrahim/Documents/GitHub/Intelligent-Eye/build/app/generated/res/google-services/debug/values/values.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,199,328,410,514,623,743,848",
+                        "endColumns": "143,128,81,103,108,119,104,81",
+                        "endOffsets": "194,323,405,509,618,738,843,925"
+                    },
+                    "to": {
+                        "startLines": "659,666,667,668,669,670,671,687",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "43355,44110,44239,44321,44425,44534,44654,47063",
+                        "endColumns": "143,128,81,103,108,119,104,81",
+                        "endOffsets": "43494,44234,44316,44420,44529,44649,44754,47140"
                     }
                 },
                 {
@@ -399,42 +435,6 @@
                         "startOffsets": "37431,41994",
                         "endColumns": "67,166",
                         "endOffsets": "37494,42156"
-                    }
-                },
-                {
-                    "source": "/Users/ibrahim/StudioProjects/Intelligent_Eye/android/app/src/main/res/values/styles.xml",
-                    "from": {
-                        "startLines": "3,16",
-                        "startColumns": "4,4",
-                        "startOffsets": "173,934",
-                        "endLines": "9,18",
-                        "endColumns": "12,12",
-                        "endOffsets": "583,1098"
-                    },
-                    "to": {
-                        "startLines": "2545,2600",
-                        "startColumns": "4,4",
-                        "startOffsets": "168294,172205",
-                        "endLines": "2551,2602",
-                        "endColumns": "12,12",
-                        "endOffsets": "168704,172369"
-                    }
-                },
-                {
-                    "source": "/Users/ibrahim/StudioProjects/Intelligent_Eye/build/app/generated/res/google-services/debug/values/values.xml",
-                    "from": {
-                        "startLines": "2,3,4,5,6,7,8,9",
-                        "startColumns": "4,4,4,4,4,4,4,4",
-                        "startOffsets": "55,199,328,410,514,623,743,848",
-                        "endColumns": "143,128,81,103,108,119,104,81",
-                        "endOffsets": "194,323,405,509,618,738,843,925"
-                    },
-                    "to": {
-                        "startLines": "659,666,667,668,669,670,671,687",
-                        "startColumns": "4,4,4,4,4,4,4,4",
-                        "startOffsets": "43355,44110,44239,44321,44425,44534,44654,47063",
-                        "endColumns": "143,128,81,103,108,119,104,81",
-                        "endOffsets": "43494,44234,44316,44420,44529,44649,44754,47140"
                     }
                 }
             ]

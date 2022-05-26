@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "/Users/ibrahim/StudioProjects/Intelligent_Eye/build/app/intermediates/incremental/mergeDebugResources/merged.dir/values-lv/values-lv.xml",
+            "outputFile": "/Users/ibrahim/Documents/GitHub/Intelligent-Eye/build/app/intermediates/incremental/mergeDebugResources/merged.dir/values-lv/values-lv.xml",
             "map": [
                 {
                     "source": "/Users/ibrahim/.gradle/caches/transforms-2/files-2.1/a4e32b8c90106c411f7623b3709b410b/browser-1.4.0/res/values-lv/values-lv.xml",

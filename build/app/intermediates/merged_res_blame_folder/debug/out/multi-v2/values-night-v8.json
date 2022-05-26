@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "/Users/ibrahim/StudioProjects/Intelligent_Eye/build/app/intermediates/incremental/mergeDebugResources/merged.dir/values-night-v8/values-night-v8.xml",
+            "outputFile": "/Users/ibrahim/Documents/GitHub/Intelligent-Eye/build/app/intermediates/incremental/mergeDebugResources/merged.dir/values-night-v8/values-night-v8.xml",
             "map": [
                 {
                     "source": "/Users/ibrahim/.gradle/caches/transforms-2/files-2.1/17d44288fc2d5c595765dccbdb28c56f/material-1.1.0-alpha05/res/values-night-v8/values-night-v8.xml",
@@ -21,7 +21,24 @@
                     }
                 },
                 {
-                    "source": "/Users/ibrahim/StudioProjects/Intelligent_Eye/android/app/src/main/res/values-night/styles.xml",
+                    "source": "/Users/ibrahim/.gradle/caches/transforms-2/files-2.1/66379968e20f6fe330aee8423bce56ee/appcompat-1.4.1/res/values-night-v8/values-night-v8.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,125,209,293,389,491,593,687",
+                        "endColumns": "69,83,83,95,101,101,93,88",
+                        "endOffsets": "120,204,288,384,486,588,682,771"
+                    },
+                    "to": {
+                        "startLines": "12,13,14,15,16,17,18,26",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "639,709,793,877,973,1075,1177,2029",
+                        "endColumns": "69,83,83,95,101,101,93,88",
+                        "endOffsets": "704,788,872,968,1070,1172,1266,2113"
+                    }
+                },
+                {
+                    "source": "/Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/res/values-night/styles.xml",
                     "from": {
                         "startLines": "3,16",
                         "startColumns": "4,4",
@@ -37,23 +54,6 @@
                         "endLines": "8,11",
                         "endColumns": "12,12",
                         "endOffsets": "465,634"
-                    }
-                },
-                {
-                    "source": "/Users/ibrahim/.gradle/caches/transforms-2/files-2.1/66379968e20f6fe330aee8423bce56ee/appcompat-1.4.1/res/values-night-v8/values-night-v8.xml",
-                    "from": {
-                        "startLines": "2,3,4,5,6,7,8,9",
-                        "startColumns": "4,4,4,4,4,4,4,4",
-                        "startOffsets": "55,125,209,293,389,491,593,687",
-                        "endColumns": "69,83,83,95,101,101,93,88",
-                        "endOffsets": "120,204,288,384,486,588,682,771"
-                    },
-                    "to": {
-                        "startLines": "12,13,14,15,16,17,18,26",
-                        "startColumns": "4,4,4,4,4,4,4,4",
-                        "startOffsets": "639,709,793,877,973,1075,1177,2029",
-                        "endColumns": "69,83,83,95,101,101,93,88",
-                        "endOffsets": "704,788,872,968,1070,1172,1266,2113"
                     }
                 }
             ]

@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "/Users/ibrahim/StudioProjects/Intelligent_Eye/build/app/intermediates/incremental/mergeDebugResources/merged.dir/values-or/values-or.xml",
+            "outputFile": "/Users/ibrahim/Documents/GitHub/Intelligent-Eye/build/app/intermediates/incremental/mergeDebugResources/merged.dir/values-or/values-or.xml",
             "map": [
                 {
                     "source": "/Users/ibrahim/.gradle/caches/transforms-2/files-2.1/ebe2fd43fc438e908cd39890dfc004c2/jetified-play-services-basement-18.0.0/res/values-or/values.xml",
