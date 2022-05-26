@@ -1,0 +1,534 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.intelligent_eye"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="19"
+8-->/Users/ibrahim/StudioProjects/Intelligent_Eye/android/app/src/main/AndroidManifest.xml
+9        android:targetSdkVersion="31" />
+9-->/Users/ibrahim/StudioProjects/Intelligent_Eye/android/app/src/main/AndroidManifest.xml
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/Users/ibrahim/StudioProjects/Intelligent_Eye/android/app/src/main/AndroidManifest.xml:40:5-66
+11-->/Users/ibrahim/StudioProjects/Intelligent_Eye/android/app/src/main/AndroidManifest.xml:40:22-64
+12    <uses-permission android:name="android.permission.WAKE_LOCK" />
+12-->[:firebase_messaging] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_messaging/intermediates/library_manifest/release/AndroidManifest.xml:8:5-68
+12-->[:firebase_messaging] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_messaging/intermediates/library_manifest/release/AndroidManifest.xml:8:22-65
+13    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+13-->[:firebase_messaging] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_messaging/intermediates/library_manifest/release/AndroidManifest.xml:9:5-79
+13-->[:firebase_messaging] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_messaging/intermediates/library_manifest/release/AndroidManifest.xml:9:22-76
+14
+15    <queries>
+15-->[:flutter_inappwebview] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_inappwebview/intermediates/library_manifest/release/AndroidManifest.xml:7:5-11:15
+16        <intent>
+16-->[:flutter_inappwebview] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_inappwebview/intermediates/library_manifest/release/AndroidManifest.xml:8:9-10:18
+17            <action android:name="android.support.customtabs.action.CustomTabsService" />
+17-->[:flutter_inappwebview] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_inappwebview/intermediates/library_manifest/release/AndroidManifest.xml:9:13-90
+17-->[:flutter_inappwebview] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_inappwebview/intermediates/library_manifest/release/AndroidManifest.xml:9:21-87
+18        </intent>
+19    </queries>
+20
+21    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+21-->[:flutter_local_notifications] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_local_notifications/intermediates/library_manifest/release/AndroidManifest.xml:7:5-81
+21-->[:flutter_local_notifications] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_local_notifications/intermediates/library_manifest/release/AndroidManifest.xml:7:22-78
+22    <uses-permission android:name="android.permission.VIBRATE" />
+22-->[:flutter_local_notifications] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_local_notifications/intermediates/library_manifest/release/AndroidManifest.xml:8:5-66
+22-->[:flutter_local_notifications] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_local_notifications/intermediates/library_manifest/release/AndroidManifest.xml:8:22-63
+23    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT" />
+23-->[:flutter_local_notifications] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_local_notifications/intermediates/library_manifest/release/AndroidManifest.xml:9:5-81
+23-->[:flutter_local_notifications] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_local_notifications/intermediates/library_manifest/release/AndroidManifest.xml:9:22-78
+24    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" /> <!-- Required by older versions of Google Play services to create IID tokens -->
+24-->[:flutter_local_notifications] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_local_notifications/intermediates/library_manifest/release/AndroidManifest.xml:10:5-79
+24-->[:flutter_local_notifications] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_local_notifications/intermediates/library_manifest/release/AndroidManifest.xml:10:22-76
+25    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+25-->[com.google.firebase:firebase-messaging:23.0.4] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/fb8ad43f19716ad681d5ccb83e0ff473/jetified-firebase-messaging-23.0.4/AndroidManifest.xml:28:5-82
+25-->[com.google.firebase:firebase-messaging:23.0.4] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/fb8ad43f19716ad681d5ccb83e0ff473/jetified-firebase-messaging-23.0.4/AndroidManifest.xml:28:22-79
+26
+27    <application
+27-->/Users/ibrahim/StudioProjects/Intelligent_Eye/android/app/src/main/AndroidManifest.xml:3:4-39:19
+28        android:name="androidx.multidex.MultiDexApplication"
+29        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+29-->[androidx.core:core:1.7.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/2a7dfc7b4136f36164559b3fb801699e/core-1.7.0/AndroidManifest.xml:24:18-86
+30        android:icon="@mipmap/ic_launcher"
+30-->/Users/ibrahim/StudioProjects/Intelligent_Eye/android/app/src/main/AndroidManifest.xml:5:9-43
+31        android:label="Intelligent Eye" >
+31-->/Users/ibrahim/StudioProjects/Intelligent_Eye/android/app/src/main/AndroidManifest.xml:4:9-40
+32        <activity
+32-->/Users/ibrahim/StudioProjects/Intelligent_Eye/android/app/src/main/AndroidManifest.xml:6:9-30:20
+33            android:name="com.example.intelligent_eye.MainActivity"
+33-->/Users/ibrahim/StudioProjects/Intelligent_Eye/android/app/src/main/AndroidManifest.xml:7:13-41
+34            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode"
+34-->/Users/ibrahim/StudioProjects/Intelligent_Eye/android/app/src/main/AndroidManifest.xml:10:13-163
+35            android:hardwareAccelerated="true"
+35-->/Users/ibrahim/StudioProjects/Intelligent_Eye/android/app/src/main/AndroidManifest.xml:11:13-47
+36            android:launchMode="singleTop"
+36-->/Users/ibrahim/StudioProjects/Intelligent_Eye/android/app/src/main/AndroidManifest.xml:8:13-43
+37            android:theme="@style/LaunchTheme"
+37-->/Users/ibrahim/StudioProjects/Intelligent_Eye/android/app/src/main/AndroidManifest.xml:9:13-47
+38            android:windowSoftInputMode="adjustResize" >
+38-->/Users/ibrahim/StudioProjects/Intelligent_Eye/android/app/src/main/AndroidManifest.xml:12:13-55
+39
+40            <!--
+41                 Specifies an Android theme to apply to this Activity as soon as
+42                 the Android process has started. This theme is visible to the user
+43                 while the Flutter UI initializes. After that, this theme continues
+44                 to determine the Window background behind the Flutter UI.
+45            -->
+46            <meta-data
+46-->/Users/ibrahim/StudioProjects/Intelligent_Eye/android/app/src/main/AndroidManifest.xml:17:13-20:17
+47                android:name="io.flutter.embedding.android.NormalTheme"
+47-->/Users/ibrahim/StudioProjects/Intelligent_Eye/android/app/src/main/AndroidManifest.xml:18:15-70
+48                android:resource="@style/NormalTheme" />
+48-->/Users/ibrahim/StudioProjects/Intelligent_Eye/android/app/src/main/AndroidManifest.xml:19:15-52
+49            <!--
+50                 Displays an Android View that continues showing the launch screen
+51                 Drawable until Flutter paints its first frame, then this splash
+52                 screen fades out. A splash screen is useful to avoid any visual
+53                 gap between the end of Android's launch screen and the painting of
+54                 Flutter's first frame.
+55            -->
+56            <intent-filter>
+56-->/Users/ibrahim/StudioProjects/Intelligent_Eye/android/app/src/main/AndroidManifest.xml:26:13-29:29
+57                <action android:name="android.intent.action.MAIN" />
+57-->/Users/ibrahim/StudioProjects/Intelligent_Eye/android/app/src/main/AndroidManifest.xml:27:17-68
+57-->/Users/ibrahim/StudioProjects/Intelligent_Eye/android/app/src/main/AndroidManifest.xml:27:25-66
+58
+59                <category android:name="android.intent.category.LAUNCHER" />
+59-->/Users/ibrahim/StudioProjects/Intelligent_Eye/android/app/src/main/AndroidManifest.xml:28:17-76
+59-->/Users/ibrahim/StudioProjects/Intelligent_Eye/android/app/src/main/AndroidManifest.xml:28:27-74
+60            </intent-filter>
+61        </activity>
+62        <!--
+63             Don't delete the meta-data below.
+64             This is used by the Flutter tool to generate GeneratedPluginRegistrant.java
+65        -->
+66        <meta-data
+66-->/Users/ibrahim/StudioProjects/Intelligent_Eye/android/app/src/main/AndroidManifest.xml:33:9-35:33
+67            android:name="flutterEmbedding"
+67-->/Users/ibrahim/StudioProjects/Intelligent_Eye/android/app/src/main/AndroidManifest.xml:34:13-44
+68            android:value="2" />
+68-->/Users/ibrahim/StudioProjects/Intelligent_Eye/android/app/src/main/AndroidManifest.xml:35:13-30
+69        <meta-data
+69-->/Users/ibrahim/StudioProjects/Intelligent_Eye/android/app/src/main/AndroidManifest.xml:36:8-38:54
+70            android:name="com.google.firebase.messaging.default_notification_channel_id"
+70-->/Users/ibrahim/StudioProjects/Intelligent_Eye/android/app/src/main/AndroidManifest.xml:37:12-88
+71            android:value="high_importance_channel" />
+71-->/Users/ibrahim/StudioProjects/Intelligent_Eye/android/app/src/main/AndroidManifest.xml:38:12-51
+72
+73        <service
+73-->[:firebase_auth] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_auth/intermediates/library_manifest/release/AndroidManifest.xml:8:9-12:19
+74            android:name="com.google.firebase.components.ComponentDiscoveryService"
+74-->[:firebase_auth] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_auth/intermediates/library_manifest/release/AndroidManifest.xml:8:18-89
+75            android:directBootAware="true"
+75-->[com.google.firebase:firebase-common:20.1.1] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e63bc89d4d900ba2ec8073352419ef3b/jetified-firebase-common-20.1.1/AndroidManifest.xml:35:13-43
+76            android:exported="false" >
+76-->[com.google.firebase:firebase-auth:21.0.3] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e0c4a0b1039941d9c395566463cec3fc/jetified-firebase-auth-21.0.3/AndroidManifest.xml:66:13-37
+77            <meta-data
+77-->[:firebase_auth] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_auth/intermediates/library_manifest/release/AndroidManifest.xml:9:13-11:85
+78                android:name="com.google.firebase.components:io.flutter.plugins.firebase.auth.FlutterFirebaseAuthRegistrar"
+78-->[:firebase_auth] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_auth/intermediates/library_manifest/release/AndroidManifest.xml:10:17-124
+79                android:value="com.google.firebase.components.ComponentRegistrar" />
+79-->[:firebase_auth] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_auth/intermediates/library_manifest/release/AndroidManifest.xml:11:17-82
+80            <meta-data
+80-->[:cloud_firestore] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/cloud_firestore/intermediates/library_manifest/release/AndroidManifest.xml:9:13-11:85
+81                android:name="com.google.firebase.components:io.flutter.plugins.firebase.firestore.FlutterFirebaseFirestoreRegistrar"
+81-->[:cloud_firestore] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/cloud_firestore/intermediates/library_manifest/release/AndroidManifest.xml:10:17-134
+82                android:value="com.google.firebase.components.ComponentRegistrar" />
+82-->[:cloud_firestore] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/cloud_firestore/intermediates/library_manifest/release/AndroidManifest.xml:11:17-82
+83            <meta-data
+83-->[:firebase_messaging] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_messaging/intermediates/library_manifest/release/AndroidManifest.xml:34:13-36:85
+84                android:name="com.google.firebase.components:io.flutter.plugins.firebase.messaging.FlutterFirebaseAppRegistrar"
+84-->[:firebase_messaging] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_messaging/intermediates/library_manifest/release/AndroidManifest.xml:35:17-128
+85                android:value="com.google.firebase.components.ComponentRegistrar" />
+85-->[:firebase_messaging] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_messaging/intermediates/library_manifest/release/AndroidManifest.xml:36:17-82
+86            <meta-data
+86-->[:firebase_core] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_core/intermediates/library_manifest/release/AndroidManifest.xml:9:13-11:85
+87                android:name="com.google.firebase.components:io.flutter.plugins.firebase.core.FlutterFirebaseCoreRegistrar"
+87-->[:firebase_core] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_core/intermediates/library_manifest/release/AndroidManifest.xml:10:17-124
+88                android:value="com.google.firebase.components.ComponentRegistrar" />
+88-->[:firebase_core] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_core/intermediates/library_manifest/release/AndroidManifest.xml:11:17-82
+89            <meta-data
+89-->[com.google.firebase:firebase-auth:21.0.3] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e0c4a0b1039941d9c395566463cec3fc/jetified-firebase-auth-21.0.3/AndroidManifest.xml:67:13-69:85
+90                android:name="com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar"
+90-->[com.google.firebase:firebase-auth:21.0.3] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e0c4a0b1039941d9c395566463cec3fc/jetified-firebase-auth-21.0.3/AndroidManifest.xml:68:17-109
+91                android:value="com.google.firebase.components.ComponentRegistrar" />
+91-->[com.google.firebase:firebase-auth:21.0.3] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e0c4a0b1039941d9c395566463cec3fc/jetified-firebase-auth-21.0.3/AndroidManifest.xml:69:17-82
+92            <meta-data
+92-->[com.google.firebase:firebase-firestore:24.1.2] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/6f480abc258b7c994ced7fa04417b03e/jetified-firebase-firestore-24.1.2/AndroidManifest.xml:20:13-22:85
+93                android:name="com.google.firebase.components:com.google.firebase.firestore.FirestoreRegistrar"
+93-->[com.google.firebase:firebase-firestore:24.1.2] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/6f480abc258b7c994ced7fa04417b03e/jetified-firebase-firestore-24.1.2/AndroidManifest.xml:21:17-111
+94                android:value="com.google.firebase.components.ComponentRegistrar" />
+94-->[com.google.firebase:firebase-firestore:24.1.2] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/6f480abc258b7c994ced7fa04417b03e/jetified-firebase-firestore-24.1.2/AndroidManifest.xml:22:17-82
+95            <meta-data
+95-->[com.google.firebase:firebase-messaging:23.0.4] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/fb8ad43f19716ad681d5ccb83e0ff473/jetified-firebase-messaging-23.0.4/AndroidManifest.xml:55:13-57:85
+96                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+96-->[com.google.firebase:firebase-messaging:23.0.4] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/fb8ad43f19716ad681d5ccb83e0ff473/jetified-firebase-messaging-23.0.4/AndroidManifest.xml:56:17-119
+97                android:value="com.google.firebase.components.ComponentRegistrar" />
+97-->[com.google.firebase:firebase-messaging:23.0.4] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/fb8ad43f19716ad681d5ccb83e0ff473/jetified-firebase-messaging-23.0.4/AndroidManifest.xml:57:17-82
+98            <meta-data
+98-->[com.google.firebase:firebase-datatransport:18.1.3] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/dff7c4ac06c74a396a7daf280f073eb8/jetified-firebase-datatransport-18.1.3/AndroidManifest.xml:28:13-30:85
+99                android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+99-->[com.google.firebase:firebase-datatransport:18.1.3] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/dff7c4ac06c74a396a7daf280f073eb8/jetified-firebase-datatransport-18.1.3/AndroidManifest.xml:29:17-115
+100                android:value="com.google.firebase.components.ComponentRegistrar" />
+100-->[com.google.firebase:firebase-datatransport:18.1.3] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/dff7c4ac06c74a396a7daf280f073eb8/jetified-firebase-datatransport-18.1.3/AndroidManifest.xml:30:17-82
+101            <meta-data
+101-->[com.google.firebase:firebase-installations:17.0.1] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/8400701a8d4fdca30f4eb52880f593f7/jetified-firebase-installations-17.0.1/AndroidManifest.xml:18:13-20:85
+102                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+102-->[com.google.firebase:firebase-installations:17.0.1] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/8400701a8d4fdca30f4eb52880f593f7/jetified-firebase-installations-17.0.1/AndroidManifest.xml:19:17-127
+103                android:value="com.google.firebase.components.ComponentRegistrar" />
+103-->[com.google.firebase:firebase-installations:17.0.1] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/8400701a8d4fdca30f4eb52880f593f7/jetified-firebase-installations-17.0.1/AndroidManifest.xml:20:17-82
+104        </service>
+105        <service
+105-->[:firebase_messaging] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_messaging/intermediates/library_manifest/release/AndroidManifest.xml:12:9-15:72
+106            android:name="io.flutter.plugins.firebase.messaging.FlutterFirebaseMessagingBackgroundService"
+106-->[:firebase_messaging] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_messaging/intermediates/library_manifest/release/AndroidManifest.xml:13:13-107
+107            android:exported="false"
+107-->[:firebase_messaging] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_messaging/intermediates/library_manifest/release/AndroidManifest.xml:14:13-37
+108            android:permission="android.permission.BIND_JOB_SERVICE" />
+108-->[:firebase_messaging] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_messaging/intermediates/library_manifest/release/AndroidManifest.xml:15:13-69
+109        <service
+109-->[:firebase_messaging] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_messaging/intermediates/library_manifest/release/AndroidManifest.xml:16:9-22:19
+110            android:name="io.flutter.plugins.firebase.messaging.FlutterFirebaseMessagingService"
+110-->[:firebase_messaging] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_messaging/intermediates/library_manifest/release/AndroidManifest.xml:17:13-97
+111            android:exported="false" >
+111-->[:firebase_messaging] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_messaging/intermediates/library_manifest/release/AndroidManifest.xml:18:13-37
+112            <intent-filter>
+112-->[:firebase_messaging] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_messaging/intermediates/library_manifest/release/AndroidManifest.xml:19:13-21:29
+113                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+113-->[:firebase_messaging] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_messaging/intermediates/library_manifest/release/AndroidManifest.xml:20:17-78
+113-->[:firebase_messaging] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_messaging/intermediates/library_manifest/release/AndroidManifest.xml:20:25-75
+114            </intent-filter>
+115        </service>
+116
+117        <receiver
+117-->[:firebase_messaging] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_messaging/intermediates/library_manifest/release/AndroidManifest.xml:24:9-31:20
+118            android:name="io.flutter.plugins.firebase.messaging.FlutterFirebaseMessagingReceiver"
+118-->[:firebase_messaging] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_messaging/intermediates/library_manifest/release/AndroidManifest.xml:25:13-98
+119            android:exported="true"
+119-->[:firebase_messaging] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_messaging/intermediates/library_manifest/release/AndroidManifest.xml:26:13-36
+120            android:permission="com.google.android.c2dm.permission.SEND" >
+120-->[:firebase_messaging] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_messaging/intermediates/library_manifest/release/AndroidManifest.xml:27:13-73
+121            <intent-filter>
+121-->[:firebase_messaging] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_messaging/intermediates/library_manifest/release/AndroidManifest.xml:28:13-30:29
+122                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+122-->[:firebase_messaging] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_messaging/intermediates/library_manifest/release/AndroidManifest.xml:29:17-81
+122-->[:firebase_messaging] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_messaging/intermediates/library_manifest/release/AndroidManifest.xml:29:25-78
+123            </intent-filter>
+124        </receiver>
+125
+126        <provider
+126-->[:firebase_messaging] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_messaging/intermediates/library_manifest/release/AndroidManifest.xml:39:9-43:38
+127            android:name="io.flutter.plugins.firebase.messaging.FlutterFirebaseMessagingInitProvider"
+127-->[:firebase_messaging] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_messaging/intermediates/library_manifest/release/AndroidManifest.xml:40:13-102
+128            android:authorities="com.example.intelligent_eye.flutterfirebasemessaginginitprovider"
+128-->[:firebase_messaging] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_messaging/intermediates/library_manifest/release/AndroidManifest.xml:41:13-88
+129            android:exported="false"
+129-->[:firebase_messaging] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_messaging/intermediates/library_manifest/release/AndroidManifest.xml:42:13-37
+130            android:initOrder="99" />
+130-->[:firebase_messaging] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_messaging/intermediates/library_manifest/release/AndroidManifest.xml:43:13-35
+131
+132        <activity
+132-->[:flutter_inappwebview] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_inappwebview/intermediates/library_manifest/release/AndroidManifest.xml:14:9-18:47
+133            android:name="com.pichillilorenzo.flutter_inappwebview.in_app_browser.InAppBrowserActivity"
+133-->[:flutter_inappwebview] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_inappwebview/intermediates/library_manifest/release/AndroidManifest.xml:15:13-104
+134            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|locale|layoutDirection|fontScale|screenLayout|density"
+134-->[:flutter_inappwebview] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_inappwebview/intermediates/library_manifest/release/AndroidManifest.xml:16:13-137
+135            android:exported="true"
+135-->[:flutter_inappwebview] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_inappwebview/intermediates/library_manifest/release/AndroidManifest.xml:17:13-36
+136            android:theme="@style/AppTheme" />
+136-->[:flutter_inappwebview] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_inappwebview/intermediates/library_manifest/release/AndroidManifest.xml:18:13-44
+137        <activity
+137-->[:flutter_inappwebview] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_inappwebview/intermediates/library_manifest/release/AndroidManifest.xml:19:9-22:55
+138            android:name="com.pichillilorenzo.flutter_inappwebview.chrome_custom_tabs.ChromeCustomTabsActivity"
+138-->[:flutter_inappwebview] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_inappwebview/intermediates/library_manifest/release/AndroidManifest.xml:20:13-112
+139            android:exported="true"
+139-->[:flutter_inappwebview] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_inappwebview/intermediates/library_manifest/release/AndroidManifest.xml:21:13-36
+140            android:theme="@style/ThemeTransparent" />
+140-->[:flutter_inappwebview] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_inappwebview/intermediates/library_manifest/release/AndroidManifest.xml:22:13-52
+141        <activity
+141-->[:flutter_inappwebview] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_inappwebview/intermediates/library_manifest/release/AndroidManifest.xml:23:9-26:55
+142            android:name="com.pichillilorenzo.flutter_inappwebview.chrome_custom_tabs.TrustedWebActivity"
+142-->[:flutter_inappwebview] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_inappwebview/intermediates/library_manifest/release/AndroidManifest.xml:24:13-106
+143            android:exported="true"
+143-->[:flutter_inappwebview] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_inappwebview/intermediates/library_manifest/release/AndroidManifest.xml:25:13-36
+144            android:theme="@style/ThemeTransparent" />
+144-->[:flutter_inappwebview] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_inappwebview/intermediates/library_manifest/release/AndroidManifest.xml:26:13-52
+145        <activity
+145-->[:flutter_inappwebview] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_inappwebview/intermediates/library_manifest/release/AndroidManifest.xml:27:9-31:55
+146            android:name="com.pichillilorenzo.flutter_inappwebview.chrome_custom_tabs.ChromeCustomTabsActivitySingleInstance"
+146-->[:flutter_inappwebview] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_inappwebview/intermediates/library_manifest/release/AndroidManifest.xml:28:13-126
+147            android:exported="true"
+147-->[:flutter_inappwebview] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_inappwebview/intermediates/library_manifest/release/AndroidManifest.xml:29:13-36
+148            android:launchMode="singleInstance"
+148-->[:flutter_inappwebview] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_inappwebview/intermediates/library_manifest/release/AndroidManifest.xml:30:13-48
+149            android:theme="@style/ThemeTransparent" />
+149-->[:flutter_inappwebview] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_inappwebview/intermediates/library_manifest/release/AndroidManifest.xml:31:13-52
+150        <activity
+150-->[:flutter_inappwebview] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_inappwebview/intermediates/library_manifest/release/AndroidManifest.xml:32:9-36:55
+151            android:name="com.pichillilorenzo.flutter_inappwebview.chrome_custom_tabs.TrustedWebActivitySingleInstance"
+151-->[:flutter_inappwebview] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_inappwebview/intermediates/library_manifest/release/AndroidManifest.xml:33:13-120
+152            android:exported="true"
+152-->[:flutter_inappwebview] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_inappwebview/intermediates/library_manifest/release/AndroidManifest.xml:34:13-36
+153            android:launchMode="singleInstance"
+153-->[:flutter_inappwebview] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_inappwebview/intermediates/library_manifest/release/AndroidManifest.xml:35:13-48
+154            android:theme="@style/ThemeTransparent" />
+154-->[:flutter_inappwebview] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_inappwebview/intermediates/library_manifest/release/AndroidManifest.xml:36:13-52
+155
+156        <receiver
+156-->[:flutter_inappwebview] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_inappwebview/intermediates/library_manifest/release/AndroidManifest.xml:38:9-41:40
+157            android:name="com.pichillilorenzo.flutter_inappwebview.chrome_custom_tabs.ActionBroadcastReceiver"
+157-->[:flutter_inappwebview] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_inappwebview/intermediates/library_manifest/release/AndroidManifest.xml:39:13-111
+158            android:enabled="true"
+158-->[:flutter_inappwebview] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_inappwebview/intermediates/library_manifest/release/AndroidManifest.xml:40:13-35
+159            android:exported="false" />
+159-->[:flutter_inappwebview] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_inappwebview/intermediates/library_manifest/release/AndroidManifest.xml:41:13-37
+160
+161        <meta-data
+161-->[:flutter_inappwebview] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_inappwebview/intermediates/library_manifest/release/AndroidManifest.xml:43:9-45:36
+162            android:name="io.flutter.embedded_views_preview"
+162-->[:flutter_inappwebview] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_inappwebview/intermediates/library_manifest/release/AndroidManifest.xml:44:13-61
+163            android:value="true" />
+163-->[:flutter_inappwebview] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_inappwebview/intermediates/library_manifest/release/AndroidManifest.xml:45:13-33
+164
+165        <receiver
+165-->[:flutter_local_notifications] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_local_notifications/intermediates/library_manifest/release/AndroidManifest.xml:13:9-15:40
+166            android:name="com.dexterous.flutterlocalnotifications.ScheduledNotificationReceiver"
+166-->[:flutter_local_notifications] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_local_notifications/intermediates/library_manifest/release/AndroidManifest.xml:14:13-97
+167            android:exported="false" />
+167-->[:flutter_local_notifications] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_local_notifications/intermediates/library_manifest/release/AndroidManifest.xml:15:13-37
+168        <receiver
+168-->[:flutter_local_notifications] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_local_notifications/intermediates/library_manifest/release/AndroidManifest.xml:16:9-25:20
+169            android:name="com.dexterous.flutterlocalnotifications.ScheduledNotificationBootReceiver"
+169-->[:flutter_local_notifications] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_local_notifications/intermediates/library_manifest/release/AndroidManifest.xml:17:13-101
+170            android:exported="false" >
+170-->[:flutter_local_notifications] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_local_notifications/intermediates/library_manifest/release/AndroidManifest.xml:18:13-37
+171            <intent-filter>
+171-->[:flutter_local_notifications] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_local_notifications/intermediates/library_manifest/release/AndroidManifest.xml:19:13-24:29
+172                <action android:name="android.intent.action.BOOT_COMPLETED" />
+172-->[:flutter_local_notifications] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_local_notifications/intermediates/library_manifest/release/AndroidManifest.xml:20:17-79
+172-->[:flutter_local_notifications] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_local_notifications/intermediates/library_manifest/release/AndroidManifest.xml:20:25-76
+173                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+173-->[:flutter_local_notifications] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_local_notifications/intermediates/library_manifest/release/AndroidManifest.xml:21:17-84
+173-->[:flutter_local_notifications] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_local_notifications/intermediates/library_manifest/release/AndroidManifest.xml:21:25-81
+174                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+174-->[:flutter_local_notifications] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_local_notifications/intermediates/library_manifest/release/AndroidManifest.xml:22:17-82
+174-->[:flutter_local_notifications] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_local_notifications/intermediates/library_manifest/release/AndroidManifest.xml:22:25-79
+175                <action android:name="com.htc.intent.action.QUICKBOOT_POWERON" />
+175-->[:flutter_local_notifications] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_local_notifications/intermediates/library_manifest/release/AndroidManifest.xml:23:17-82
+175-->[:flutter_local_notifications] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_local_notifications/intermediates/library_manifest/release/AndroidManifest.xml:23:25-79
+176            </intent-filter>
+177        </receiver>
+178
+179        <activity
+179-->[:url_launcher_android] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/url_launcher_android/intermediates/library_manifest/release/AndroidManifest.xml:8:9-11:74
+180            android:name="io.flutter.plugins.urllauncher.WebViewActivity"
+180-->[:url_launcher_android] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/url_launcher_android/intermediates/library_manifest/release/AndroidManifest.xml:9:13-74
+181            android:exported="false"
+181-->[:url_launcher_android] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/url_launcher_android/intermediates/library_manifest/release/AndroidManifest.xml:10:13-37
+182            android:theme="@android:style/Theme.NoTitleBar.Fullscreen" />
+182-->[:url_launcher_android] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/url_launcher_android/intermediates/library_manifest/release/AndroidManifest.xml:11:13-71
+183
+184        <uses-library
+184-->[androidx.window:window:1.0.0-beta04] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/53f2252e353d4f878d1991b464eda9e0/jetified-window-1.0.0-beta04/AndroidManifest.xml:25:9-27:40
+185            android:name="androidx.window.extensions"
+185-->[androidx.window:window:1.0.0-beta04] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/53f2252e353d4f878d1991b464eda9e0/jetified-window-1.0.0-beta04/AndroidManifest.xml:26:13-54
+186            android:required="false" />
+186-->[androidx.window:window:1.0.0-beta04] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/53f2252e353d4f878d1991b464eda9e0/jetified-window-1.0.0-beta04/AndroidManifest.xml:27:13-37
+187        <uses-library
+187-->[androidx.window:window:1.0.0-beta04] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/53f2252e353d4f878d1991b464eda9e0/jetified-window-1.0.0-beta04/AndroidManifest.xml:28:9-30:40
+188            android:name="androidx.window.sidecar"
+188-->[androidx.window:window:1.0.0-beta04] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/53f2252e353d4f878d1991b464eda9e0/jetified-window-1.0.0-beta04/AndroidManifest.xml:29:13-51
+189            android:required="false" />
+189-->[androidx.window:window:1.0.0-beta04] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/53f2252e353d4f878d1991b464eda9e0/jetified-window-1.0.0-beta04/AndroidManifest.xml:30:13-37
+190
+191        <activity
+191-->[com.google.firebase:firebase-auth:21.0.3] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e0c4a0b1039941d9c395566463cec3fc/jetified-firebase-auth-21.0.3/AndroidManifest.xml:27:9-44:20
+192            android:name="com.google.firebase.auth.internal.GenericIdpActivity"
+192-->[com.google.firebase:firebase-auth:21.0.3] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e0c4a0b1039941d9c395566463cec3fc/jetified-firebase-auth-21.0.3/AndroidManifest.xml:28:13-80
+193            android:excludeFromRecents="true"
+193-->[com.google.firebase:firebase-auth:21.0.3] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e0c4a0b1039941d9c395566463cec3fc/jetified-firebase-auth-21.0.3/AndroidManifest.xml:29:13-46
+194            android:exported="true"
+194-->[com.google.firebase:firebase-auth:21.0.3] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e0c4a0b1039941d9c395566463cec3fc/jetified-firebase-auth-21.0.3/AndroidManifest.xml:30:13-36
+195            android:launchMode="singleTask"
+195-->[com.google.firebase:firebase-auth:21.0.3] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e0c4a0b1039941d9c395566463cec3fc/jetified-firebase-auth-21.0.3/AndroidManifest.xml:31:13-44
+196            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+196-->[com.google.firebase:firebase-auth:21.0.3] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e0c4a0b1039941d9c395566463cec3fc/jetified-firebase-auth-21.0.3/AndroidManifest.xml:32:13-72
+197            <intent-filter>
+197-->[com.google.firebase:firebase-auth:21.0.3] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e0c4a0b1039941d9c395566463cec3fc/jetified-firebase-auth-21.0.3/AndroidManifest.xml:33:13-43:29
+198                <action android:name="android.intent.action.VIEW" />
+198-->[com.google.firebase:firebase-auth:21.0.3] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e0c4a0b1039941d9c395566463cec3fc/jetified-firebase-auth-21.0.3/AndroidManifest.xml:34:17-69
+198-->[com.google.firebase:firebase-auth:21.0.3] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e0c4a0b1039941d9c395566463cec3fc/jetified-firebase-auth-21.0.3/AndroidManifest.xml:34:25-66
+199
+200                <category android:name="android.intent.category.DEFAULT" />
+200-->[com.google.firebase:firebase-auth:21.0.3] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e0c4a0b1039941d9c395566463cec3fc/jetified-firebase-auth-21.0.3/AndroidManifest.xml:36:17-76
+200-->[com.google.firebase:firebase-auth:21.0.3] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e0c4a0b1039941d9c395566463cec3fc/jetified-firebase-auth-21.0.3/AndroidManifest.xml:36:27-73
+201                <category android:name="android.intent.category.BROWSABLE" />
+201-->[com.google.firebase:firebase-auth:21.0.3] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e0c4a0b1039941d9c395566463cec3fc/jetified-firebase-auth-21.0.3/AndroidManifest.xml:37:17-78
+201-->[com.google.firebase:firebase-auth:21.0.3] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e0c4a0b1039941d9c395566463cec3fc/jetified-firebase-auth-21.0.3/AndroidManifest.xml:37:27-75
+202
+203                <data
+203-->[com.google.firebase:firebase-auth:21.0.3] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e0c4a0b1039941d9c395566463cec3fc/jetified-firebase-auth-21.0.3/AndroidManifest.xml:39:17-42:51
+204                    android:host="firebase.auth"
+204-->[com.google.firebase:firebase-auth:21.0.3] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e0c4a0b1039941d9c395566463cec3fc/jetified-firebase-auth-21.0.3/AndroidManifest.xml:40:21-49
+205                    android:path="/"
+205-->[com.google.firebase:firebase-auth:21.0.3] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e0c4a0b1039941d9c395566463cec3fc/jetified-firebase-auth-21.0.3/AndroidManifest.xml:41:21-37
+206                    android:scheme="genericidp" />
+206-->[com.google.firebase:firebase-auth:21.0.3] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e0c4a0b1039941d9c395566463cec3fc/jetified-firebase-auth-21.0.3/AndroidManifest.xml:42:21-48
+207            </intent-filter>
+208        </activity>
+209        <activity
+209-->[com.google.firebase:firebase-auth:21.0.3] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e0c4a0b1039941d9c395566463cec3fc/jetified-firebase-auth-21.0.3/AndroidManifest.xml:45:9-62:20
+210            android:name="com.google.firebase.auth.internal.RecaptchaActivity"
+210-->[com.google.firebase:firebase-auth:21.0.3] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e0c4a0b1039941d9c395566463cec3fc/jetified-firebase-auth-21.0.3/AndroidManifest.xml:46:13-79
+211            android:excludeFromRecents="true"
+211-->[com.google.firebase:firebase-auth:21.0.3] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e0c4a0b1039941d9c395566463cec3fc/jetified-firebase-auth-21.0.3/AndroidManifest.xml:47:13-46
+212            android:exported="true"
+212-->[com.google.firebase:firebase-auth:21.0.3] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e0c4a0b1039941d9c395566463cec3fc/jetified-firebase-auth-21.0.3/AndroidManifest.xml:48:13-36
+213            android:launchMode="singleTask"
+213-->[com.google.firebase:firebase-auth:21.0.3] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e0c4a0b1039941d9c395566463cec3fc/jetified-firebase-auth-21.0.3/AndroidManifest.xml:49:13-44
+214            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+214-->[com.google.firebase:firebase-auth:21.0.3] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e0c4a0b1039941d9c395566463cec3fc/jetified-firebase-auth-21.0.3/AndroidManifest.xml:50:13-72
+215            <intent-filter>
+215-->[com.google.firebase:firebase-auth:21.0.3] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e0c4a0b1039941d9c395566463cec3fc/jetified-firebase-auth-21.0.3/AndroidManifest.xml:51:13-61:29
+216                <action android:name="android.intent.action.VIEW" />
+216-->[com.google.firebase:firebase-auth:21.0.3] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e0c4a0b1039941d9c395566463cec3fc/jetified-firebase-auth-21.0.3/AndroidManifest.xml:34:17-69
+216-->[com.google.firebase:firebase-auth:21.0.3] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e0c4a0b1039941d9c395566463cec3fc/jetified-firebase-auth-21.0.3/AndroidManifest.xml:34:25-66
+217
+218                <category android:name="android.intent.category.DEFAULT" />
+218-->[com.google.firebase:firebase-auth:21.0.3] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e0c4a0b1039941d9c395566463cec3fc/jetified-firebase-auth-21.0.3/AndroidManifest.xml:36:17-76
+218-->[com.google.firebase:firebase-auth:21.0.3] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e0c4a0b1039941d9c395566463cec3fc/jetified-firebase-auth-21.0.3/AndroidManifest.xml:36:27-73
+219                <category android:name="android.intent.category.BROWSABLE" />
+219-->[com.google.firebase:firebase-auth:21.0.3] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e0c4a0b1039941d9c395566463cec3fc/jetified-firebase-auth-21.0.3/AndroidManifest.xml:37:17-78
+219-->[com.google.firebase:firebase-auth:21.0.3] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e0c4a0b1039941d9c395566463cec3fc/jetified-firebase-auth-21.0.3/AndroidManifest.xml:37:27-75
+220
+221                <data
+221-->[com.google.firebase:firebase-auth:21.0.3] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e0c4a0b1039941d9c395566463cec3fc/jetified-firebase-auth-21.0.3/AndroidManifest.xml:39:17-42:51
+222                    android:host="firebase.auth"
+222-->[com.google.firebase:firebase-auth:21.0.3] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e0c4a0b1039941d9c395566463cec3fc/jetified-firebase-auth-21.0.3/AndroidManifest.xml:40:21-49
+223                    android:path="/"
+223-->[com.google.firebase:firebase-auth:21.0.3] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e0c4a0b1039941d9c395566463cec3fc/jetified-firebase-auth-21.0.3/AndroidManifest.xml:41:21-37
+224                    android:scheme="recaptcha" />
+224-->[com.google.firebase:firebase-auth:21.0.3] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e0c4a0b1039941d9c395566463cec3fc/jetified-firebase-auth-21.0.3/AndroidManifest.xml:42:21-48
+225            </intent-filter>
+226        </activity>
+227
+228        <receiver
+228-->[com.google.firebase:firebase-messaging:23.0.4] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/fb8ad43f19716ad681d5ccb83e0ff473/jetified-firebase-messaging-23.0.4/AndroidManifest.xml:31:9-38:20
+229            android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+229-->[com.google.firebase:firebase-messaging:23.0.4] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/fb8ad43f19716ad681d5ccb83e0ff473/jetified-firebase-messaging-23.0.4/AndroidManifest.xml:32:13-78
+230            android:exported="true"
+230-->[com.google.firebase:firebase-messaging:23.0.4] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/fb8ad43f19716ad681d5ccb83e0ff473/jetified-firebase-messaging-23.0.4/AndroidManifest.xml:33:13-36
+231            android:permission="com.google.android.c2dm.permission.SEND" >
+231-->[com.google.firebase:firebase-messaging:23.0.4] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/fb8ad43f19716ad681d5ccb83e0ff473/jetified-firebase-messaging-23.0.4/AndroidManifest.xml:34:13-73
+232            <intent-filter>
+232-->[:firebase_messaging] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_messaging/intermediates/library_manifest/release/AndroidManifest.xml:28:13-30:29
+233                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+233-->[:firebase_messaging] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_messaging/intermediates/library_manifest/release/AndroidManifest.xml:29:17-81
+233-->[:firebase_messaging] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_messaging/intermediates/library_manifest/release/AndroidManifest.xml:29:25-78
+234            </intent-filter>
+235        </receiver>
+236        <!--
+237             FirebaseMessagingService performs security checks at runtime,
+238             but set to not exported to explicitly avoid allowing another app to call it.
+239        -->
+240        <service
+240-->[com.google.firebase:firebase-messaging:23.0.4] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/fb8ad43f19716ad681d5ccb83e0ff473/jetified-firebase-messaging-23.0.4/AndroidManifest.xml:44:9-51:19
+241            android:name="com.google.firebase.messaging.FirebaseMessagingService"
+241-->[com.google.firebase:firebase-messaging:23.0.4] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/fb8ad43f19716ad681d5ccb83e0ff473/jetified-firebase-messaging-23.0.4/AndroidManifest.xml:45:13-82
+242            android:directBootAware="true"
+242-->[com.google.firebase:firebase-messaging:23.0.4] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/fb8ad43f19716ad681d5ccb83e0ff473/jetified-firebase-messaging-23.0.4/AndroidManifest.xml:46:13-43
+243            android:exported="false" >
+243-->[com.google.firebase:firebase-messaging:23.0.4] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/fb8ad43f19716ad681d5ccb83e0ff473/jetified-firebase-messaging-23.0.4/AndroidManifest.xml:47:13-37
+244            <intent-filter android:priority="-500" >
+244-->[:firebase_messaging] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_messaging/intermediates/library_manifest/release/AndroidManifest.xml:19:13-21:29
+245                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+245-->[:firebase_messaging] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_messaging/intermediates/library_manifest/release/AndroidManifest.xml:20:17-78
+245-->[:firebase_messaging] /Users/ibrahim/StudioProjects/Intelligent_Eye/build/firebase_messaging/intermediates/library_manifest/release/AndroidManifest.xml:20:25-75
+246            </intent-filter>
+247        </service>
+248
+249        <provider
+249-->[com.google.firebase:firebase-common:20.1.1] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e63bc89d4d900ba2ec8073352419ef3b/jetified-firebase-common-20.1.1/AndroidManifest.xml:26:9-31:39
+250            android:name="com.google.firebase.provider.FirebaseInitProvider"
+250-->[com.google.firebase:firebase-common:20.1.1] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e63bc89d4d900ba2ec8073352419ef3b/jetified-firebase-common-20.1.1/AndroidManifest.xml:27:13-77
+251            android:authorities="com.example.intelligent_eye.firebaseinitprovider"
+251-->[com.google.firebase:firebase-common:20.1.1] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e63bc89d4d900ba2ec8073352419ef3b/jetified-firebase-common-20.1.1/AndroidManifest.xml:28:13-72
+252            android:directBootAware="true"
+252-->[com.google.firebase:firebase-common:20.1.1] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e63bc89d4d900ba2ec8073352419ef3b/jetified-firebase-common-20.1.1/AndroidManifest.xml:29:13-43
+253            android:exported="false"
+253-->[com.google.firebase:firebase-common:20.1.1] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e63bc89d4d900ba2ec8073352419ef3b/jetified-firebase-common-20.1.1/AndroidManifest.xml:30:13-37
+254            android:initOrder="100" />
+254-->[com.google.firebase:firebase-common:20.1.1] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e63bc89d4d900ba2ec8073352419ef3b/jetified-firebase-common-20.1.1/AndroidManifest.xml:31:13-36
+255
+256        <activity
+256-->[com.google.android.gms:play-services-base:18.0.1] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/8e2414859c00c367b171ab8ab8a8c838/jetified-play-services-base-18.0.1/AndroidManifest.xml:20:9-22:45
+257            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+257-->[com.google.android.gms:play-services-base:18.0.1] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/8e2414859c00c367b171ab8ab8a8c838/jetified-play-services-base-18.0.1/AndroidManifest.xml:20:19-85
+258            android:exported="false"
+258-->[com.google.android.gms:play-services-base:18.0.1] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/8e2414859c00c367b171ab8ab8a8c838/jetified-play-services-base-18.0.1/AndroidManifest.xml:22:19-43
+259            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+259-->[com.google.android.gms:play-services-base:18.0.1] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/8e2414859c00c367b171ab8ab8a8c838/jetified-play-services-base-18.0.1/AndroidManifest.xml:21:19-78
+260
+261        <meta-data
+261-->[com.google.android.gms:play-services-basement:18.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/ebe2fd43fc438e908cd39890dfc004c2/jetified-play-services-basement-18.0.0/AndroidManifest.xml:21:9-23:69
+262            android:name="com.google.android.gms.version"
+262-->[com.google.android.gms:play-services-basement:18.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/ebe2fd43fc438e908cd39890dfc004c2/jetified-play-services-basement-18.0.0/AndroidManifest.xml:22:13-58
+263            android:value="@integer/google_play_services_version" />
+263-->[com.google.android.gms:play-services-basement:18.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/ebe2fd43fc438e908cd39890dfc004c2/jetified-play-services-basement-18.0.0/AndroidManifest.xml:23:13-66
+264
+265        <provider
+265-->[androidx.emoji2:emoji2:1.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e9ebd07ece100a2f061fbc6dcbcf454a/jetified-emoji2-1.0.0/AndroidManifest.xml:26:9-34:20
+266            android:name="androidx.startup.InitializationProvider"
+266-->[androidx.emoji2:emoji2:1.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e9ebd07ece100a2f061fbc6dcbcf454a/jetified-emoji2-1.0.0/AndroidManifest.xml:27:13-67
+267            android:authorities="com.example.intelligent_eye.androidx-startup"
+267-->[androidx.emoji2:emoji2:1.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e9ebd07ece100a2f061fbc6dcbcf454a/jetified-emoji2-1.0.0/AndroidManifest.xml:28:13-68
+268            android:exported="false" >
+268-->[androidx.emoji2:emoji2:1.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e9ebd07ece100a2f061fbc6dcbcf454a/jetified-emoji2-1.0.0/AndroidManifest.xml:29:13-37
+269            <meta-data
+269-->[androidx.emoji2:emoji2:1.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e9ebd07ece100a2f061fbc6dcbcf454a/jetified-emoji2-1.0.0/AndroidManifest.xml:31:13-33:52
+270                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+270-->[androidx.emoji2:emoji2:1.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e9ebd07ece100a2f061fbc6dcbcf454a/jetified-emoji2-1.0.0/AndroidManifest.xml:32:17-75
+271                android:value="androidx.startup" />
+271-->[androidx.emoji2:emoji2:1.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e9ebd07ece100a2f061fbc6dcbcf454a/jetified-emoji2-1.0.0/AndroidManifest.xml:33:17-49
+272            <meta-data
+272-->[androidx.lifecycle:lifecycle-process:2.4.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/c12148a813edac258029c2411faaac8a/jetified-lifecycle-process-2.4.0/AndroidManifest.xml:31:13-33:52
+273                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+273-->[androidx.lifecycle:lifecycle-process:2.4.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/c12148a813edac258029c2411faaac8a/jetified-lifecycle-process-2.4.0/AndroidManifest.xml:32:17-78
+274                android:value="androidx.startup" />
+274-->[androidx.lifecycle:lifecycle-process:2.4.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/c12148a813edac258029c2411faaac8a/jetified-lifecycle-process-2.4.0/AndroidManifest.xml:33:17-49
+275        </provider>
+276
+277        <service
+277-->[com.google.android.datatransport:transport-backend-cct:3.1.4] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/8af7772758f01ebe39dd58be7c49e841/jetified-transport-backend-cct-3.1.4/AndroidManifest.xml:29:9-35:19
+278            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+278-->[com.google.android.datatransport:transport-backend-cct:3.1.4] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/8af7772758f01ebe39dd58be7c49e841/jetified-transport-backend-cct-3.1.4/AndroidManifest.xml:30:13-103
+279            android:exported="false" >
+279-->[com.google.android.datatransport:transport-backend-cct:3.1.4] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/8af7772758f01ebe39dd58be7c49e841/jetified-transport-backend-cct-3.1.4/AndroidManifest.xml:31:13-37
+280            <meta-data
+280-->[com.google.android.datatransport:transport-backend-cct:3.1.4] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/8af7772758f01ebe39dd58be7c49e841/jetified-transport-backend-cct-3.1.4/AndroidManifest.xml:32:13-34:39
+281                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+281-->[com.google.android.datatransport:transport-backend-cct:3.1.4] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/8af7772758f01ebe39dd58be7c49e841/jetified-transport-backend-cct-3.1.4/AndroidManifest.xml:33:17-94
+282                android:value="cct" />
+282-->[com.google.android.datatransport:transport-backend-cct:3.1.4] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/8af7772758f01ebe39dd58be7c49e841/jetified-transport-backend-cct-3.1.4/AndroidManifest.xml:34:17-36
+283        </service>
+284        <service
+284-->[com.google.android.datatransport:transport-runtime:3.1.4] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/192edf839cf17fcbe738b8bd74f681a8/jetified-transport-runtime-3.1.4/AndroidManifest.xml:26:9-30:19
+285            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+285-->[com.google.android.datatransport:transport-runtime:3.1.4] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/192edf839cf17fcbe738b8bd74f681a8/jetified-transport-runtime-3.1.4/AndroidManifest.xml:27:13-117
+286            android:exported="false"
+286-->[com.google.android.datatransport:transport-runtime:3.1.4] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/192edf839cf17fcbe738b8bd74f681a8/jetified-transport-runtime-3.1.4/AndroidManifest.xml:28:13-37
+287            android:permission="android.permission.BIND_JOB_SERVICE" >
+287-->[com.google.android.datatransport:transport-runtime:3.1.4] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/192edf839cf17fcbe738b8bd74f681a8/jetified-transport-runtime-3.1.4/AndroidManifest.xml:29:13-69
+288        </service>
+289
+290        <receiver
+290-->[com.google.android.datatransport:transport-runtime:3.1.4] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/192edf839cf17fcbe738b8bd74f681a8/jetified-transport-runtime-3.1.4/AndroidManifest.xml:32:9-34:40
+291            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+291-->[com.google.android.datatransport:transport-runtime:3.1.4] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/192edf839cf17fcbe738b8bd74f681a8/jetified-transport-runtime-3.1.4/AndroidManifest.xml:33:13-132
+292            android:exported="false" />
+292-->[com.google.android.datatransport:transport-runtime:3.1.4] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/192edf839cf17fcbe738b8bd74f681a8/jetified-transport-runtime-3.1.4/AndroidManifest.xml:34:13-37
+293    </application>
+294
+295</manifest>

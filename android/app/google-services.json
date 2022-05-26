@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "699374017896",
+    "firebase_url": "https://intelligent-eye-a5674-default-rtdb.firebaseio.com",
+    "project_id": "intelligent-eye-a5674",
+    "storage_bucket": "intelligent-eye-a5674.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:699374017896:android:9d6286428e75a45092cadd",
+        "android_client_info": {
+          "package_name": "com.example.intelligent_eye"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "699374017896-jis8jdphd8gfm3n6ee0t2ofqfuthaq16.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBeG2jFIUyFSz6X_IePXl4x6POP4NsiEEA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "699374017896-jis8jdphd8gfm3n6ee0t2ofqfuthaq16.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "699374017896-ovm2ic2ia1e0h8n39c19otdnoj67mk6k.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.intelligentEye"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
