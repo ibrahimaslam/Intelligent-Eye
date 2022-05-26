@@ -1,9 +1,9 @@
 -- Merging decision tree log ---
 manifest
-ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:1:1-41:12
-INJECTED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:1:1-41:12
-INJECTED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:1:1-41:12
-INJECTED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:1:1-41:12
+ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:1:1-42:12
+INJECTED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:1:1-42:12
+INJECTED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:1:1-42:12
+INJECTED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:1:1-42:12
 MERGED from [:shared_preferences_android] /Users/ibrahim/Documents/GitHub/Intelligent-Eye/build/shared_preferences_android/intermediates/library_manifest/release/AndroidManifest.xml:2:1-7:12
 MERGED from [:firebase_auth] /Users/ibrahim/Documents/GitHub/Intelligent-Eye/build/firebase_auth/intermediates/library_manifest/release/AndroidManifest.xml:2:1-15:12
 MERGED from [:cloud_firestore] /Users/ibrahim/Documents/GitHub/Intelligent-Eye/build/cloud_firestore/intermediates/library_manifest/release/AndroidManifest.xml:2:1-15:12
@@ -16,7 +16,7 @@ MERGED from [:url_launcher_android] /Users/ibrahim/Documents/GitHub/Intelligent-
 MERGED from [com.google.firebase:firebase-analytics:21.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/7e7765f48887bbfcfa1c53c0a48d28f8/jetified-firebase-analytics-21.0.0/AndroidManifest.xml:2:1-9:12
 MERGED from [androidx.window:window-java:1.0.0-beta04] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/9bf1744731ac38e2978a56368274f372/jetified-window-java-1.0.0-beta04/AndroidManifest.xml:17:1-23:12
 MERGED from [androidx.window:window:1.0.0-beta04] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/53f2252e353d4f878d1991b464eda9e0/jetified-window-1.0.0-beta04/AndroidManifest.xml:17:1-33:12
-MERGED from [com.google.android.material:material:1.1.0-alpha05] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/17d44288fc2d5c595765dccbdb28c56f/material-1.1.0-alpha05/AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.android.material:material:1.1.0-alpha02] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/eba5b8fcb3e0d0da144792fc9c92277b/material-1.1.0-alpha02/AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.multidex:multidex:2.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/65e21340410b5af3971ec706f8c6c7f8/multidex-2.0.0/AndroidManifest.xml:17:1-22:12
 MERGED from [com.google.firebase:firebase-messaging:23.0.5] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/2d7d9cb2bfab3cb0867f5f5ed09b39e0/jetified-firebase-messaging-23.0.5/AndroidManifest.xml:17:1-61:12
 MERGED from [com.google.firebase:firebase-datatransport:18.1.4] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/af5a59f6143325eb6ef23f51a452f0c5/jetified-firebase-datatransport-18.1.4/AndroidManifest.xml:15:1-34:12
@@ -33,6 +33,7 @@ MERGED from [com.google.firebase:firebase-common:20.1.1] /Users/ibrahim/.gradle/
 MERGED from [androidx.webkit:webkit:1.4.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/24b3c6bb8b6769c9717007af7c433e57/webkit-1.4.0/AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.browser:browser:1.4.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/a4e32b8c90106c411f7623b3709b410b/browser-1.4.0/AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.appcompat:appcompat:1.4.1] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/66379968e20f6fe330aee8423bce56ee/appcompat-1.4.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.recyclerview:recyclerview:1.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/08a840e0532cba72b5e03b4ea8738043/recyclerview-1.0.0/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/f833621ef95787a16c5b53080327091c/legacy-support-core-ui-1.0.0/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/4fbb3c35df8c4faa23a0bb29df2ce1bb/swiperefreshlayout-1.1.0/AndroidManifest.xml:17:1-24:12
 MERGED from [com.google.android.gms:play-services-measurement:21.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/a6fe648ebbb2bc8061462b7cfd2058aa/jetified-play-services-measurement-21.0.0/AndroidManifest.xml:17:1-46:12
@@ -41,10 +42,8 @@ MERGED from [com.google.android.gms:play-services-measurement-impl:21.0.0] /User
 MERGED from [com.google.android.gms:play-services-stats:17.0.2] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/85525a13764ead8ee71f76d7b8340e16/jetified-play-services-stats-17.0.2/AndroidManifest.xml:2:1-9:12
 MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/70310177a2ce50af8696691951ee31b8/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/473a21ebef38e3c722c35a1fb2e674f5/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.transition:transition:1.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/34b5dd5f982c8ce8345aa26bf1ebb155/transition-1.0.0/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.cardview:cardview:1.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/27ca18c22168e415dd8654d3d8633c25/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0-alpha01] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/ab1c9560bf249a4589e13b9e56f94109/coordinatorlayout-1.1.0-alpha01/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.recyclerview:recyclerview:1.1.0-alpha01] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/ec2fbc4786957605128ada1cf9e019fe/recyclerview-1.1.0-alpha01/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.transition:transition:1.0.1] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/cd3d4deec81268b99a46e5d0d7c4baff/transition-1.0.1/AndroidManifest.xml:17:1-22:12
 MERGED from [com.google.android.gms:play-services-auth-api-phone:17.4.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/4aa8f3105afee0dfd3fadf2659d8f68d/jetified-play-services-auth-api-phone-17.4.0/AndroidManifest.xml:2:1-7:12
 MERGED from [com.google.android.gms:play-services-safetynet:17.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/d46375b1b334541e28b10c5527a2f53c/jetified-play-services-safetynet-17.0.0/AndroidManifest.xml:17:1-24:12
 MERGED from [com.google.firebase:firebase-database-collection:18.0.1] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/c16c1ff56284fd51bfd0d6a8460f929e/jetified-firebase-database-collection-18.0.1/AndroidManifest.xml:2:1-9:12
@@ -70,6 +69,7 @@ MERGED from [androidx.media:media:1.1.0] /Users/ibrahim/.gradle/caches/transform
 MERGED from [androidx.appcompat:appcompat-resources:1.4.1] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/ff399c3879ce79e6b5b48ecddb5bd2d6/jetified-appcompat-resources-1.4.1/AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/edaf477737ccab7c88db278824df44e4/drawerlayout-1.0.0/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/a8089bef735264b67885b4cb0f223682/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/4b0e63558e4f497f5cc56387dc7abefe/coordinatorlayout-1.0.0/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/7ff7222057917885f0576468685bcb35/slidingpanelayout-1.0.0/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.customview:customview:1.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/c0888dc6c79b64d0467fb25d1ee23ac6/customview-1.0.0/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/7a55281cb9eceb831e547c8b52157427/asynclayoutinflater-1.0.0/AndroidManifest.xml:17:1-22:12
@@ -94,25 +94,25 @@ MERGED from [io.grpc:grpc-android:1.44.1] /Users/ibrahim/.gradle/caches/transfor
 MERGED from [com.jakewharton.threetenabp:threetenabp:1.2.3] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/ee4cf695ff1b7925907cf3e3c314f0cf/jetified-threetenabp-1.2.3/AndroidManifest.xml:2:1-9:12
 MERGED from [com.google.firebase:protolite-well-known-types:18.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/312601fe645159aad7c7623b44c9ea90/jetified-protolite-well-known-types-18.0.0/AndroidManifest.xml:2:1-11:12
 MERGED from [androidx.annotation:annotation-experimental:1.1.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/8d5e51b3bf0719596b5e51e26835223d/jetified-annotation-experimental-1.1.0/AndroidManifest.xml:17:1-24:12
-INJECTED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:1:1-41:12
-INJECTED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:1:1-41:12
-INJECTED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:1:1-41:12
+INJECTED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:1:1-42:12
+INJECTED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:1:1-42:12
+INJECTED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:1:1-42:12
 	package
 		ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:2:5-42
 		INJECTED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml
 		INJECTED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml
 	android:versionName
 		INJECTED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml
-		ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:1:1-41:12
+		ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:1:1-42:12
 		INJECTED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml
 	android:versionCode
 		INJECTED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml
-		ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:1:1-41:12
+		ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:1:1-42:12
 		INJECTED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml
 	xmlns:android
 		ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:1:11-69
 application
-ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:3:4-39:19
+ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:3:4-40:19
 MERGED from [:firebase_auth] /Users/ibrahim/Documents/GitHub/Intelligent-Eye/build/firebase_auth/intermediates/library_manifest/release/AndroidManifest.xml:7:5-13:19
 MERGED from [:firebase_auth] /Users/ibrahim/Documents/GitHub/Intelligent-Eye/build/firebase_auth/intermediates/library_manifest/release/AndroidManifest.xml:7:5-13:19
 MERGED from [:cloud_firestore] /Users/ibrahim/Documents/GitHub/Intelligent-Eye/build/cloud_firestore/intermediates/library_manifest/release/AndroidManifest.xml:7:5-13:19
@@ -131,8 +131,8 @@ MERGED from [com.google.firebase:firebase-analytics:21.0.0] /Users/ibrahim/.grad
 MERGED from [com.google.firebase:firebase-analytics:21.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/7e7765f48887bbfcfa1c53c0a48d28f8/jetified-firebase-analytics-21.0.0/AndroidManifest.xml:7:5-20
 MERGED from [androidx.window:window:1.0.0-beta04] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/53f2252e353d4f878d1991b464eda9e0/jetified-window-1.0.0-beta04/AndroidManifest.xml:24:5-31:19
 MERGED from [androidx.window:window:1.0.0-beta04] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/53f2252e353d4f878d1991b464eda9e0/jetified-window-1.0.0-beta04/AndroidManifest.xml:24:5-31:19
-MERGED from [com.google.android.material:material:1.1.0-alpha05] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/17d44288fc2d5c595765dccbdb28c56f/material-1.1.0-alpha05/AndroidManifest.xml:22:5-20
-MERGED from [com.google.android.material:material:1.1.0-alpha05] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/17d44288fc2d5c595765dccbdb28c56f/material-1.1.0-alpha05/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.1.0-alpha02] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/eba5b8fcb3e0d0da144792fc9c92277b/material-1.1.0-alpha02/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.1.0-alpha02] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/eba5b8fcb3e0d0da144792fc9c92277b/material-1.1.0-alpha02/AndroidManifest.xml:22:5-20
 MERGED from [com.google.firebase:firebase-messaging:23.0.5] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/2d7d9cb2bfab3cb0867f5f5ed09b39e0/jetified-firebase-messaging-23.0.5/AndroidManifest.xml:30:5-59:19
 MERGED from [com.google.firebase:firebase-messaging:23.0.5] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/2d7d9cb2bfab3cb0867f5f5ed09b39e0/jetified-firebase-messaging-23.0.5/AndroidManifest.xml:30:5-59:19
 MERGED from [com.google.firebase:firebase-datatransport:18.1.4] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/af5a59f6143325eb6ef23f51a452f0c5/jetified-firebase-datatransport-18.1.4/AndroidManifest.xml:24:5-32:19
@@ -198,49 +198,51 @@ MERGED from [com.jakewharton.threetenabp:threetenabp:1.2.3] /Users/ibrahim/.grad
 	android:icon
 		ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:5:9-43
 activity#com.example.intelligent_eye.MainActivity
-ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:6:9-30:20
+ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:6:9-31:20
 	android:launchMode
-		ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:8:13-43
+		ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:9:13-43
 	android:hardwareAccelerated
-		ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:11:13-47
+		ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:12:13-47
 	android:windowSoftInputMode
-		ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:12:13-55
+		ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:13:13-55
+	android:exported
+		ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:7:13-36
 	android:configChanges
-		ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:10:13-163
+		ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:11:13-163
 	android:theme
-		ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:9:13-47
+		ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:10:13-47
 	android:name
-		ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:7:13-41
+		ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:8:13-41
 meta-data#io.flutter.embedding.android.NormalTheme
-ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:17:13-20:17
+ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:18:13-21:17
 	android:resource
-		ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:19:15-52
+		ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:20:15-52
 	android:name
-		ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:18:15-70
+		ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:19:15-70
 intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:26:13-29:29
+ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:27:13-30:29
 action#android.intent.action.MAIN
-ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:27:17-68
+ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:28:17-68
 	android:name
-		ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:27:25-66
+		ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:28:25-66
 category#android.intent.category.LAUNCHER
-ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:28:17-76
+ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:29:17-76
 	android:name
-		ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:28:27-74
+		ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:29:27-74
 meta-data#flutterEmbedding
-ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:33:9-35:33
+ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:34:9-36:33
 	android:value
-		ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:35:13-30
+		ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:36:13-30
 	android:name
-		ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:34:13-44
+		ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:35:13-44
 meta-data#com.google.firebase.messaging.default_notification_channel_id
-ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:36:8-38:54
+ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:37:8-39:54
 	android:value
-		ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:38:12-51
+		ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:39:12-51
 	android:name
-		ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:37:12-88
+		ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:38:12-88
 uses-permission#android.permission.INTERNET
-ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:40:5-66
+ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:41:5-66
 MERGED from [:firebase_messaging] /Users/ibrahim/Documents/GitHub/Intelligent-Eye/build/firebase_messaging/intermediates/library_manifest/release/AndroidManifest.xml:7:5-67
 MERGED from [:firebase_messaging] /Users/ibrahim/Documents/GitHub/Intelligent-Eye/build/firebase_messaging/intermediates/library_manifest/release/AndroidManifest.xml:7:5-67
 MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.5] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/c60937e83d32783588e36e3765193bff/jetified-transport-backend-cct-3.1.5/AndroidManifest.xml:26:5-67
@@ -262,7 +264,7 @@ MERGED from [com.google.android.gms:play-services-cloud-messaging:17.0.1] /Users
 MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/1322c5d0aa091fa16aaec81f4a09310d/jetified-play-services-measurement-sdk-api-21.0.0/AndroidManifest.xml:23:5-67
 MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/1322c5d0aa091fa16aaec81f4a09310d/jetified-play-services-measurement-sdk-api-21.0.0/AndroidManifest.xml:23:5-67
 	android:name
-		ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:40:22-64
+		ADDED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml:41:22-64
 uses-sdk
 INJECTED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/android/app/src/main/AndroidManifest.xml
@@ -291,8 +293,8 @@ MERGED from [androidx.window:window-java:1.0.0-beta04] /Users/ibrahim/.gradle/ca
 MERGED from [androidx.window:window-java:1.0.0-beta04] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/9bf1744731ac38e2978a56368274f372/jetified-window-java-1.0.0-beta04/AndroidManifest.xml:19:5-21:41
 MERGED from [androidx.window:window:1.0.0-beta04] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/53f2252e353d4f878d1991b464eda9e0/jetified-window-1.0.0-beta04/AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.window:window:1.0.0-beta04] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/53f2252e353d4f878d1991b464eda9e0/jetified-window-1.0.0-beta04/AndroidManifest.xml:20:5-22:41
-MERGED from [com.google.android.material:material:1.1.0-alpha05] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/17d44288fc2d5c595765dccbdb28c56f/material-1.1.0-alpha05/AndroidManifest.xml:20:5-44
-MERGED from [com.google.android.material:material:1.1.0-alpha05] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/17d44288fc2d5c595765dccbdb28c56f/material-1.1.0-alpha05/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.1.0-alpha02] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/eba5b8fcb3e0d0da144792fc9c92277b/material-1.1.0-alpha02/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.1.0-alpha02] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/eba5b8fcb3e0d0da144792fc9c92277b/material-1.1.0-alpha02/AndroidManifest.xml:20:5-44
 MERGED from [androidx.multidex:multidex:2.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/65e21340410b5af3971ec706f8c6c7f8/multidex-2.0.0/AndroidManifest.xml:20:5-43
 MERGED from [androidx.multidex:multidex:2.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/65e21340410b5af3971ec706f8c6c7f8/multidex-2.0.0/AndroidManifest.xml:20:5-43
 MERGED from [com.google.firebase:firebase-messaging:23.0.5] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/2d7d9cb2bfab3cb0867f5f5ed09b39e0/jetified-firebase-messaging-23.0.5/AndroidManifest.xml:21:5-23:41
@@ -325,6 +327,8 @@ MERGED from [androidx.browser:browser:1.4.0] /Users/ibrahim/.gradle/caches/trans
 MERGED from [androidx.browser:browser:1.4.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/a4e32b8c90106c411f7623b3709b410b/browser-1.4.0/AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.appcompat:appcompat:1.4.1] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/66379968e20f6fe330aee8423bce56ee/appcompat-1.4.1/AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.appcompat:appcompat:1.4.1] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/66379968e20f6fe330aee8423bce56ee/appcompat-1.4.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/08a840e0532cba72b5e03b4ea8738043/recyclerview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/08a840e0532cba72b5e03b4ea8738043/recyclerview-1.0.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/f833621ef95787a16c5b53080327091c/legacy-support-core-ui-1.0.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/f833621ef95787a16c5b53080327091c/legacy-support-core-ui-1.0.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/4fbb3c35df8c4faa23a0bb29df2ce1bb/swiperefreshlayout-1.1.0/AndroidManifest.xml:20:5-22:41
@@ -341,14 +345,10 @@ MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/ibrahim/.gr
 MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/70310177a2ce50af8696691951ee31b8/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/473a21ebef38e3c722c35a1fb2e674f5/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/473a21ebef38e3c722c35a1fb2e674f5/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.transition:transition:1.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/34b5dd5f982c8ce8345aa26bf1ebb155/transition-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.transition:transition:1.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/34b5dd5f982c8ce8345aa26bf1ebb155/transition-1.0.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.cardview:cardview:1.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/27ca18c22168e415dd8654d3d8633c25/cardview-1.0.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.cardview:cardview:1.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/27ca18c22168e415dd8654d3d8633c25/cardview-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0-alpha01] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/ab1c9560bf249a4589e13b9e56f94109/coordinatorlayout-1.1.0-alpha01/AndroidManifest.xml:20:5-44
-MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0-alpha01] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/ab1c9560bf249a4589e13b9e56f94109/coordinatorlayout-1.1.0-alpha01/AndroidManifest.xml:20:5-44
-MERGED from [androidx.recyclerview:recyclerview:1.1.0-alpha01] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/ec2fbc4786957605128ada1cf9e019fe/recyclerview-1.1.0-alpha01/AndroidManifest.xml:20:5-44
-MERGED from [androidx.recyclerview:recyclerview:1.1.0-alpha01] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/ec2fbc4786957605128ada1cf9e019fe/recyclerview-1.1.0-alpha01/AndroidManifest.xml:20:5-44
-MERGED from [androidx.transition:transition:1.0.1] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/cd3d4deec81268b99a46e5d0d7c4baff/transition-1.0.1/AndroidManifest.xml:20:5-44
-MERGED from [androidx.transition:transition:1.0.1] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/cd3d4deec81268b99a46e5d0d7c4baff/transition-1.0.1/AndroidManifest.xml:20:5-44
 MERGED from [com.google.android.gms:play-services-auth-api-phone:17.4.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/4aa8f3105afee0dfd3fadf2659d8f68d/jetified-play-services-auth-api-phone-17.4.0/AndroidManifest.xml:5:5-44
 MERGED from [com.google.android.gms:play-services-auth-api-phone:17.4.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/4aa8f3105afee0dfd3fadf2659d8f68d/jetified-play-services-auth-api-phone-17.4.0/AndroidManifest.xml:5:5-44
 MERGED from [com.google.android.gms:play-services-safetynet:17.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/d46375b1b334541e28b10c5527a2f53c/jetified-play-services-safetynet-17.0.0/AndroidManifest.xml:20:5-44
@@ -399,6 +399,8 @@ MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/ibrahim/.gradle/ca
 MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/edaf477737ccab7c88db278824df44e4/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/a8089bef735264b67885b4cb0f223682/viewpager-1.0.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/a8089bef735264b67885b4cb0f223682/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/4b0e63558e4f497f5cc56387dc7abefe/coordinatorlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/4b0e63558e4f497f5cc56387dc7abefe/coordinatorlayout-1.0.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/7ff7222057917885f0576468685bcb35/slidingpanelayout-1.0.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/7ff7222057917885f0576468685bcb35/slidingpanelayout-1.0.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.customview:customview:1.0.0] /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/c0888dc6c79b64d0467fb25d1ee23ac6/customview-1.0.0/AndroidManifest.xml:20:5-44

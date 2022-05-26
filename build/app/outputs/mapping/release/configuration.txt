@@ -332,7 +332,7 @@
 -dontwarn sun.misc.Signal
 
 # End of content from /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/770bf7b6d391d8f1894dfd020fd67c1d/rules/lib/META-INF/proguard/coroutines.pro
-# The proguard configuration file for the following section is /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/17d44288fc2d5c595765dccbdb28c56f/material-1.1.0-alpha05/proguard.txt
+# The proguard configuration file for the following section is /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/eba5b8fcb3e0d0da144792fc9c92277b/material-1.1.0-alpha02/proguard.txt
 # Copyright (C) 2015 The Android Open Source Project
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
@@ -374,7 +374,7 @@
 -keep class com.google.android.material.theme.MaterialComponentsViewInflater { *; }
 
 
-# End of content from /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/17d44288fc2d5c595765dccbdb28c56f/material-1.1.0-alpha05/proguard.txt
+# End of content from /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/eba5b8fcb3e0d0da144792fc9c92277b/material-1.1.0-alpha02/proguard.txt
 # The proguard configuration file for the following section is /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/c60937e83d32783588e36e3765193bff/jetified-transport-backend-cct-3.1.5/proguard.txt
 -dontwarn com.google.auto.value.AutoValue
 -dontwarn com.google.auto.value.AutoValue$Builder
@@ -511,6 +511,29 @@
 }
 
 # End of content from /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/66379968e20f6fe330aee8423bce56ee/appcompat-1.4.1/proguard.txt
+# The proguard configuration file for the following section is /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/08a840e0532cba72b5e03b4ea8738043/recyclerview-1.0.0/proguard.txt
+# Copyright (C) 2015 The Android Open Source Project
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#      http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+
+# When layoutManager xml attribute is used, RecyclerView inflates
+#LayoutManagers' constructors using reflection.
+-keep public class * extends androidx.recyclerview.widget.RecyclerView$LayoutManager {
+    public <init>(android.content.Context, android.util.AttributeSet, int, int);
+    public <init>();
+}
+
+# End of content from /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/08a840e0532cba72b5e03b4ea8738043/recyclerview-1.0.0/proguard.txt
 # The proguard configuration file for the following section is /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/a6fe648ebbb2bc8061462b7cfd2058aa/jetified-play-services-measurement-21.0.0/proguard.txt
 # We keep all fields for every generated proto file as the runtime uses
 # reflection over them that ProGuard cannot detect. Without this keep
@@ -538,59 +561,7 @@
 }
 
 # End of content from /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/5a2c8cffc944a0993372a7decd9c6135/jetified-play-services-measurement-impl-21.0.0/proguard.txt
-# The proguard configuration file for the following section is /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/ab1c9560bf249a4589e13b9e56f94109/coordinatorlayout-1.1.0-alpha01/proguard.txt
-# Copyright (C) 2016 The Android Open Source Project
-#
-# Licensed under the Apache License, Version 2.0 (the "License");
-# you may not use this file except in compliance with the License.
-# You may obtain a copy of the License at
-#
-#      http://www.apache.org/licenses/LICENSE-2.0
-#
-# Unless required by applicable law or agreed to in writing, software
-# distributed under the License is distributed on an "AS IS" BASIS,
-# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-# See the License for the specific language governing permissions and
-# limitations under the License.
-
-# CoordinatorLayout resolves the behaviors of its child components with reflection.
--keep public class * extends androidx.coordinatorlayout.widget.CoordinatorLayout$Behavior {
-    public <init>(android.content.Context, android.util.AttributeSet);
-    public <init>();
-}
-
-# Make sure we keep annotations for CoordinatorLayout's DefaultBehavior and ViewPager's DecorView
--keepattributes *Annotation*
-
-# End of content from /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/ab1c9560bf249a4589e13b9e56f94109/coordinatorlayout-1.1.0-alpha01/proguard.txt
-# The proguard configuration file for the following section is /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/ec2fbc4786957605128ada1cf9e019fe/recyclerview-1.1.0-alpha01/proguard.txt
-# Copyright (C) 2015 The Android Open Source Project
-#
-# Licensed under the Apache License, Version 2.0 (the "License");
-# you may not use this file except in compliance with the License.
-# You may obtain a copy of the License at
-#
-#      http://www.apache.org/licenses/LICENSE-2.0
-#
-# Unless required by applicable law or agreed to in writing, software
-# distributed under the License is distributed on an "AS IS" BASIS,
-# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-# See the License for the specific language governing permissions and
-# limitations under the License.
-
-# When layoutManager xml attribute is used, RecyclerView inflates
-#LayoutManagers' constructors using reflection.
--keep public class * extends androidx.recyclerview.widget.RecyclerView$LayoutManager {
-    public <init>(android.content.Context, android.util.AttributeSet, int, int);
-    public <init>();
-}
-
--keepclassmembers class androidx.recyclerview.widget.RecyclerView {
-    public void suppressLayout(boolean);
-    public boolean isLayoutSuppressed();
-}
-# End of content from /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/ec2fbc4786957605128ada1cf9e019fe/recyclerview-1.1.0-alpha01/proguard.txt
-# The proguard configuration file for the following section is /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/cd3d4deec81268b99a46e5d0d7c4baff/transition-1.0.1/proguard.txt
+# The proguard configuration file for the following section is /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/34b5dd5f982c8ce8345aa26bf1ebb155/transition-1.0.0/proguard.txt
 # Copyright (C) 2017 The Android Open Source Project
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
@@ -610,7 +581,7 @@
   androidx.transition.ChangeBounds$ViewBounds mViewBounds;
 }
 
-# End of content from /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/cd3d4deec81268b99a46e5d0d7c4baff/transition-1.0.1/proguard.txt
+# End of content from /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/34b5dd5f982c8ce8345aa26bf1ebb155/transition-1.0.0/proguard.txt
 # The proguard configuration file for the following section is /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/8e2414859c00c367b171ab8ab8a8c838/jetified-play-services-base-18.0.1/proguard.txt
 # b/35135904 Ensure that proguard will not strip the mResultGuardian.
 -keepclassmembers class com.google.android.gms.common.api.internal.BasePendingResult {
@@ -783,6 +754,31 @@
     public static final android.os.Parcelable$Creator *;
 }
 # End of content from /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/329751972c1e177978059d2911b685af/media-1.1.0/proguard.txt
+# The proguard configuration file for the following section is /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/4b0e63558e4f497f5cc56387dc7abefe/coordinatorlayout-1.0.0/proguard.txt
+# Copyright (C) 2016 The Android Open Source Project
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#      http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+
+# CoordinatorLayout resolves the behaviors of its child components with reflection.
+-keep public class * extends androidx.coordinatorlayout.widget.CoordinatorLayout$Behavior {
+    public <init>(android.content.Context, android.util.AttributeSet);
+    public <init>();
+}
+
+# Make sure we keep annotations for CoordinatorLayout's DefaultBehavior and ViewPager's DecorView
+-keepattributes *Annotation*
+
+# End of content from /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/4b0e63558e4f497f5cc56387dc7abefe/coordinatorlayout-1.0.0/proguard.txt
 # The proguard configuration file for the following section is /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/b6a6135a2e6574910e1253f8ad8d6f18/vectordrawable-animated-1.1.0/proguard.txt
 # Copyright (C) 2016 The Android Open Source Project
 #
