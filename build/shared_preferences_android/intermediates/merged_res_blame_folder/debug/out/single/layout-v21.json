@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "/Users/ibrahim/Documents/GitHub/Intelligent-Eye/build/shared_preferences_android/intermediates/res/merged/debug/layout-v21/notification_template_icon_group.xml",
+        "source": "/Users/ibrahim/.gradle/caches/transforms-2/files-2.1/50b448d3c0b265512af8515f8f7c8d1a/core-1.6.0/res/layout-v21/notification_template_icon_group.xml"
+    },
+    {
+        "merged": "/Users/ibrahim/Documents/GitHub/Intelligent-Eye/build/shared_preferences_android/intermediates/res/merged/debug/layout-v21/notification_template_custom_big.xml",
+        "source": "/Users/ibrahim/.gradle/caches/transforms-2/files-2.1/50b448d3c0b265512af8515f8f7c8d1a/core-1.6.0/res/layout-v21/notification_template_custom_big.xml"
+    },
+    {
+        "merged": "/Users/ibrahim/Documents/GitHub/Intelligent-Eye/build/shared_preferences_android/intermediates/res/merged/debug/layout-v21/notification_action_tombstone.xml",
+        "source": "/Users/ibrahim/.gradle/caches/transforms-2/files-2.1/50b448d3c0b265512af8515f8f7c8d1a/core-1.6.0/res/layout-v21/notification_action_tombstone.xml"
+    },
+    {
+        "merged": "/Users/ibrahim/Documents/GitHub/Intelligent-Eye/build/shared_preferences_android/intermediates/res/merged/debug/layout-v21/notification_action.xml",
+        "source": "/Users/ibrahim/.gradle/caches/transforms-2/files-2.1/50b448d3c0b265512af8515f8f7c8d1a/core-1.6.0/res/layout-v21/notification_action.xml"
+    }
+]

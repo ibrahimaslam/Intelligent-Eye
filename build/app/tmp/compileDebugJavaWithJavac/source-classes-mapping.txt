@@ -1,0 +1,4 @@
+io/flutter/plugins/GeneratedPluginRegistrant.java
+ io.flutter.plugins.GeneratedPluginRegistrant
+com/example/intelligent_eye/BuildConfig.java
+ com.example.intelligent_eye.BuildConfig

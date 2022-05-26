@@ -1,0 +1,34 @@
+{
+    "logs": [
+        {
+            "outputFile": "/Users/ibrahim/Documents/GitHub/Intelligent-Eye/build/shared_preferences_android/intermediates/incremental/mergeDebugResources/merged.dir/values-lo/values-lo.xml",
+            "map": [
+                {
+                    "source": "/Users/ibrahim/.gradle/caches/transforms-2/files-2.1/50b448d3c0b265512af8515f8f7c8d1a/core-1.6.0/res/values-lo/values-lo.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "100",
+                        "endOffsets": "151"
+                    }
+                }
+            ]
+        },
+        {
+            "outputFile": "/Users/ibrahim/Documents/GitHub/Intelligent-Eye/build/shared_preferences_android/intermediates/res/merged/debug/values-lo/values-lo.xml",
+            "map": [
+                {
+                    "source": "/Users/ibrahim/.gradle/caches/transforms-2/files-2.1/50b448d3c0b265512af8515f8f7c8d1a/core-1.6.0/res/values-lo/values-lo.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "100",
+                        "endOffsets": "151"
+                    }
+                }
+            ]
+        }
+    ]
+}
