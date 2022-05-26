@@ -34473,10 +34473,10 @@ com.google.android.material.transformation.ExpandableBehavior:
     private static final int STATE_EXPANDED
     private static final int STATE_COLLAPSED
 com.google.android.gms.internal.firebase-auth-api.zzqu
-com.google.firebase.messaging.-$$Lambda$FirebaseMessaging$Uyx38-Jmg4xvTvNieX_4Y_cQnyc:
-    public final void onNewToken(java.lang.String)
 com.google.firebase.firestore.auth.-$$Lambda$FirebaseAppCheckTokenProvider$hu48mr03bfT6X2LDSOXJket2KbA:
     public final void onAppCheckTokenChanged(com.google.firebase.appcheck.AppCheckTokenResult)
+com.google.firebase.messaging.-$$Lambda$FirebaseMessaging$Uyx38-Jmg4xvTvNieX_4Y_cQnyc:
+    public final void onNewToken(java.lang.String)
 kotlinx.coroutines.scheduling.ExperimentalCoroutineDispatcher:
     public void close()
     public java.lang.String toString()
