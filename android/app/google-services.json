@@ -8,9 +8,9 @@
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:699374017896:android:9d6286428e75a45092cadd",
+        "mobilesdk_app_id": "1:699374017896:android:3de9b1d17de8143892cadd",
         "android_client_info": {
-          "package_name": "com.example.intelligent_eye"
+          "package_name": "com.techbuzz.intelligenteye"
         }
       },
       "oauth_client": [
@@ -32,10 +32,10 @@
               "client_type": 3
             },
             {
-              "client_id": "699374017896-ovm2ic2ia1e0h8n39c19otdnoj67mk6k.apps.googleusercontent.com",
+              "client_id": "699374017896-d7untlnghgu7ve4ti19cu1bogbrkm397.apps.googleusercontent.com",
               "client_type": 2,
               "ios_info": {
-                "bundle_id": "com.example.intelligentEye"
+                "bundle_id": "com.techbuzz.intelligent-eye"
               }
             }
           ]

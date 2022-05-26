@@ -1,4 +1,4 @@
-# The proguard configuration file for the following section is /Users/ibrahim/StudioProjects/Intelligent_Eye/build/app/intermediates/proguard-files/proguard-android.txt-4.1.3
+# The proguard configuration file for the following section is /Users/ibrahim/Documents/GitHub/Intelligent-Eye/build/app/intermediates/proguard-files/proguard-android.txt-4.1.3
 # This is a configuration file for ProGuard.
 # http://proguard.sourceforge.net/index.html#manual/usage.html
 #
@@ -110,7 +110,7 @@
 # These classes are duplicated between android.jar and core-lambda-stubs.jar.
 -dontnote java.lang.invoke.**
 
-# End of content from /Users/ibrahim/StudioProjects/Intelligent_Eye/build/app/intermediates/proguard-files/proguard-android.txt-4.1.3
+# End of content from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/build/app/intermediates/proguard-files/proguard-android.txt-4.1.3
 # The proguard configuration file for the following section is /Users/ibrahim/Development/flutter/packages/flutter_tools/gradle/flutter_proguard_rules.pro
 # Build the ephemeral app in a module project.
 # Prevents: Warning: library class <plugin-package> depends on program class io.flutter.plugin.**
@@ -121,7 +121,7 @@
 -dontwarn android.**
 
 # End of content from /Users/ibrahim/Development/flutter/packages/flutter_tools/gradle/flutter_proguard_rules.pro
-# The proguard configuration file for the following section is /Users/ibrahim/StudioProjects/Intelligent_Eye/build/app/intermediates/aapt_proguard_file/release/aapt_rules.txt
+# The proguard configuration file for the following section is /Users/ibrahim/Documents/GitHub/Intelligent-Eye/build/app/intermediates/aapt_proguard_file/release/aapt_rules.txt
 -keep class androidx.core.app.CoreComponentFactory { <init>(); }
 -keep class androidx.multidex.MultiDexApplication { <init>(); }
 -keep class androidx.startup.InitializationProvider { <init>(); }
@@ -132,6 +132,9 @@
 -keep class com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver { <init>(); }
 -keep class com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService { <init>(); }
 -keep class com.google.android.gms.common.api.GoogleApiActivity { <init>(); }
+-keep class com.google.android.gms.measurement.AppMeasurementJobService { <init>(); }
+-keep class com.google.android.gms.measurement.AppMeasurementReceiver { <init>(); }
+-keep class com.google.android.gms.measurement.AppMeasurementService { <init>(); }
 -keep class com.google.firebase.auth.internal.GenericIdpActivity { <init>(); }
 -keep class com.google.firebase.auth.internal.RecaptchaActivity { <init>(); }
 -keep class com.google.firebase.components.ComponentDiscoveryService { <init>(); }
@@ -226,8 +229,8 @@
 -keepclassmembers class * { *** shareButtonClicked(android.view.MenuItem); }
 
 
-# End of content from /Users/ibrahim/StudioProjects/Intelligent_Eye/build/app/intermediates/aapt_proguard_file/release/aapt_rules.txt
-# The proguard configuration file for the following section is /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_inappwebview/intermediates/consumer_proguard_dir/release/lib0/proguard.txt
+# End of content from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/build/app/intermediates/aapt_proguard_file/release/aapt_rules.txt
+# The proguard configuration file for the following section is /Users/ibrahim/Documents/GitHub/Intelligent-Eye/build/flutter_inappwebview/intermediates/consumer_proguard_dir/release/lib0/proguard.txt
 # WebView
 -keepattributes *JavascriptInterface*
 -keepclassmembers class * {
@@ -245,7 +248,7 @@
      private *;
 }
 -keep class com.pichillilorenzo.flutter_inappwebview.** { *; }
-# End of content from /Users/ibrahim/StudioProjects/Intelligent_Eye/build/flutter_inappwebview/intermediates/consumer_proguard_dir/release/lib0/proguard.txt
+# End of content from /Users/ibrahim/Documents/GitHub/Intelligent-Eye/build/flutter_inappwebview/intermediates/consumer_proguard_dir/release/lib0/proguard.txt
 # The proguard configuration file for the following section is /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/53f2252e353d4f878d1991b464eda9e0/jetified-window-1.0.0-beta04/proguard.txt
 # Copyright (C) 2020 The Android Open Source Project
 #
@@ -372,7 +375,15 @@
 
 
 # End of content from /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/17d44288fc2d5c595765dccbdb28c56f/material-1.1.0-alpha05/proguard.txt
-# The proguard configuration file for the following section is /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e0c4a0b1039941d9c395566463cec3fc/jetified-firebase-auth-21.0.3/proguard.txt
+# The proguard configuration file for the following section is /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/c60937e83d32783588e36e3765193bff/jetified-transport-backend-cct-3.1.5/proguard.txt
+-dontwarn com.google.auto.value.AutoValue
+-dontwarn com.google.auto.value.AutoValue$Builder
+
+# End of content from /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/c60937e83d32783588e36e3765193bff/jetified-transport-backend-cct-3.1.5/proguard.txt
+# The proguard configuration file for the following section is /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/acc1a8d4dfc1a7dc4da4959fbec3d85e/jetified-firebase-encoders-json-18.0.0/proguard.txt
+
+# End of content from /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/acc1a8d4dfc1a7dc4da4959fbec3d85e/jetified-firebase-encoders-json-18.0.0/proguard.txt
+# The proguard configuration file for the following section is /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e22e396cbd0521bbd1922e2c5a76e9da/jetified-firebase-auth-21.0.4/proguard.txt
 -dontwarn com.google.appengine.api.**
 -dontwarn okio.**
 -dontwarn org.apache.**
@@ -396,7 +407,7 @@
   <fields>;
 }
 
-# End of content from /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e0c4a0b1039941d9c395566463cec3fc/jetified-firebase-auth-21.0.3/proguard.txt
+# End of content from /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e22e396cbd0521bbd1922e2c5a76e9da/jetified-firebase-auth-21.0.4/proguard.txt
 # The proguard configuration file for the following section is /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/6f480abc258b7c994ced7fa04417b03e/jetified-firebase-firestore-24.1.2/proguard.txt
 # Needed for DNS resolution.  Present in OpenJDK, but not Android
 -dontwarn javax.naming.**
@@ -418,6 +429,20 @@
 -dontwarn com.google.j2objc.annotations.**
 
 # End of content from /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/6f480abc258b7c994ced7fa04417b03e/jetified-firebase-firestore-24.1.2/proguard.txt
+# The proguard configuration file for the following section is /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e0b41fc4aed99d948f5ea30a4f8c7b2b/jetified-play-services-measurement-api-21.0.0/proguard.txt
+# Can be removed once we pull in a dependency on firebase-common that includes
+# https://github.com/firebase/firebase-android-sdk/pull/1472/commits/856f1ca1151cdd88679bbc778892f23dfa34fc06#diff-a2ed34b5a38b4c6c686b09e54865eb48
+-dontwarn com.google.auto.value.AutoValue
+-dontwarn com.google.auto.value.AutoValue$Builder
+
+# We keep all fields for every generated proto file as the runtime uses
+# reflection over them that ProGuard cannot detect. Without this keep
+# rule, fields may be removed that would cause runtime failures.
+-keepclassmembers class * extends com.google.android.gms.internal.measurement.zzkc {
+  <fields>;
+}
+
+# End of content from /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/e0b41fc4aed99d948f5ea30a4f8c7b2b/jetified-play-services-measurement-api-21.0.0/proguard.txt
 # The proguard configuration file for the following section is /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/aab44a35a51e32d3f5727199e98e5803/jetified-firebase-auth-interop-20.0.0/proguard.txt
 # Can be removed once we pull in a dependency on firebase-common that includes
 # https://github.com/firebase/firebase-android-sdk/pull/1472/commits/856f1ca1151cdd88679bbc778892f23dfa34fc06#diff-a2ed34b5a38b4c6c686b09e54865eb48
@@ -486,6 +511,33 @@
 }
 
 # End of content from /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/66379968e20f6fe330aee8423bce56ee/appcompat-1.4.1/proguard.txt
+# The proguard configuration file for the following section is /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/a6fe648ebbb2bc8061462b7cfd2058aa/jetified-play-services-measurement-21.0.0/proguard.txt
+# We keep all fields for every generated proto file as the runtime uses
+# reflection over them that ProGuard cannot detect. Without this keep
+# rule, fields may be removed that would cause runtime failures.
+-keepclassmembers class * extends com.google.android.gms.internal.measurement.zzkc {
+  <fields>;
+}
+
+# End of content from /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/a6fe648ebbb2bc8061462b7cfd2058aa/jetified-play-services-measurement-21.0.0/proguard.txt
+# The proguard configuration file for the following section is /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/ee7c7b03c0b417a8cd0fa5eb17810d43/jetified-play-services-measurement-sdk-21.0.0/proguard.txt
+# We keep all fields for every generated proto file as the runtime uses
+# reflection over them that ProGuard cannot detect. Without this keep
+# rule, fields may be removed that would cause runtime failures.
+-keepclassmembers class * extends com.google.android.gms.internal.measurement.zzkc {
+  <fields>;
+}
+
+# End of content from /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/ee7c7b03c0b417a8cd0fa5eb17810d43/jetified-play-services-measurement-sdk-21.0.0/proguard.txt
+# The proguard configuration file for the following section is /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/5a2c8cffc944a0993372a7decd9c6135/jetified-play-services-measurement-impl-21.0.0/proguard.txt
+# We keep all fields for every generated proto file as the runtime uses
+# reflection over them that ProGuard cannot detect. Without this keep
+# rule, fields may be removed that would cause runtime failures.
+-keepclassmembers class * extends com.google.android.gms.internal.measurement.zzkc {
+  <fields>;
+}
+
+# End of content from /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/5a2c8cffc944a0993372a7decd9c6135/jetified-play-services-measurement-impl-21.0.0/proguard.txt
 # The proguard configuration file for the following section is /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/ab1c9560bf249a4589e13b9e56f94109/coordinatorlayout-1.1.0-alpha01/proguard.txt
 # Copyright (C) 2016 The Android Open Source Project
 #
@@ -572,6 +624,24 @@
 
 
 # End of content from /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/5861ac80c6fb003f40aa44008cd54144/jetified-play-services-tasks-18.0.1/proguard.txt
+# The proguard configuration file for the following section is /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/1322c5d0aa091fa16aaec81f4a09310d/jetified-play-services-measurement-sdk-api-21.0.0/proguard.txt
+# We keep all fields for every generated proto file as the runtime uses
+# reflection over them that ProGuard cannot detect. Without this keep
+# rule, fields may be removed that would cause runtime failures.
+-keepclassmembers class * extends com.google.android.gms.internal.measurement.zzkc {
+  <fields>;
+}
+
+# End of content from /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/1322c5d0aa091fa16aaec81f4a09310d/jetified-play-services-measurement-sdk-api-21.0.0/proguard.txt
+# The proguard configuration file for the following section is /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/0c56a07f67554956248036841c66986e/jetified-play-services-measurement-base-21.0.0/proguard.txt
+# We keep all fields for every generated proto file as the runtime uses
+# reflection over them that ProGuard cannot detect. Without this keep
+# rule, fields may be removed that would cause runtime failures.
+-keepclassmembers class * extends com.google.android.gms.internal.measurement.zzkc {
+  <fields>;
+}
+
+# End of content from /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/0c56a07f67554956248036841c66986e/jetified-play-services-measurement-base-21.0.0/proguard.txt
 # The proguard configuration file for the following section is /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/ebe2fd43fc438e908cd39890dfc004c2/jetified-play-services-basement-18.0.0/proguard.txt
 # Needed when building against pre-Marshmallow SDK.
 -dontwarn android.security.NetworkSecurityPolicy
@@ -681,6 +751,13 @@
 -assumenosideeffects class androidx.startup.StartupLogger
 
 # End of content from /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/34c571d62d88cfd58428841656eabc95/jetified-startup-runtime-1.0.0/proguard.txt
+# The proguard configuration file for the following section is /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/905a0699950f4f6eca425a5a27ad100d/jetified-firebase-components-17.0.0/proguard.txt
+-dontwarn com.google.firebase.components.Component$Instantiation
+-dontwarn com.google.firebase.components.Component$ComponentType
+
+-keep class * implements com.google.firebase.components.ComponentRegistrar
+
+# End of content from /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/905a0699950f4f6eca425a5a27ad100d/jetified-firebase-components-17.0.0/proguard.txt
 # The proguard configuration file for the following section is /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/329751972c1e177978059d2911b685af/media-1.1.0/proguard.txt
 # Copyright (C) 2017 The Android Open Source Project
 #
@@ -794,26 +871,11 @@
 }
 
 # End of content from /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/402fb2bbaac3ae79ed27351c93457942/lifecycle-viewmodel-2.3.1/proguard.txt
-# The proguard configuration file for the following section is /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/905a0699950f4f6eca425a5a27ad100d/jetified-firebase-components-17.0.0/proguard.txt
--dontwarn com.google.firebase.components.Component$Instantiation
--dontwarn com.google.firebase.components.Component$ComponentType
-
--keep class * implements com.google.firebase.components.ComponentRegistrar
-
-# End of content from /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/905a0699950f4f6eca425a5a27ad100d/jetified-firebase-components-17.0.0/proguard.txt
-# The proguard configuration file for the following section is /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/8af7772758f01ebe39dd58be7c49e841/jetified-transport-backend-cct-3.1.4/proguard.txt
--dontwarn com.google.auto.value.AutoValue
--dontwarn com.google.auto.value.AutoValue$Builder
-
-# End of content from /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/8af7772758f01ebe39dd58be7c49e841/jetified-transport-backend-cct-3.1.4/proguard.txt
 # The proguard configuration file for the following section is /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/ee1646460a0f42642850f1559bf2a888/jetified-transport-api-3.0.0/proguard.txt
 -dontwarn com.google.auto.value.AutoValue
 -dontwarn com.google.auto.value.AutoValue$Builder
 
 # End of content from /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/ee1646460a0f42642850f1559bf2a888/jetified-transport-api-3.0.0/proguard.txt
-# The proguard configuration file for the following section is /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/acc1a8d4dfc1a7dc4da4959fbec3d85e/jetified-firebase-encoders-json-18.0.0/proguard.txt
-
-# End of content from /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/acc1a8d4dfc1a7dc4da4959fbec3d85e/jetified-firebase-encoders-json-18.0.0/proguard.txt
 # The proguard configuration file for the following section is /Users/ibrahim/.gradle/caches/transforms-2/files-2.1/a909085d738da3da2700d0e086a9a7f8/lifecycle-runtime-2.4.0/proguard.txt
 -keepattributes AnnotationDefault,
                 RuntimeVisibleAnnotations,

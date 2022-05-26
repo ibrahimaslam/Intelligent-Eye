@@ -4,7 +4,7 @@
     "type": "APK",
     "kind": "Directory"
   },
-  "applicationId": "com.example.intelligent_eye",
+  "applicationId": "com.techbuzz.intelligenteye",
   "variantName": "processDebugResources",
   "elements": [
     {
