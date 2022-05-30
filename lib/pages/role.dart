@@ -98,6 +98,7 @@ class _RolePageState extends State<RolePage> {
                             },
                             shape: RoundedRectangleBorder(
                                 borderRadius: BorderRadius.circular(80.0)),
+                            // color: Colors.green,
                             padding: const EdgeInsets.all(0.0),
                             child: Ink(
                               decoration: BoxDecoration(
@@ -109,7 +110,7 @@ class _RolePageState extends State<RolePage> {
                                   borderRadius: BorderRadius.circular(30.0)),
                               child: Container(
                                 constraints:
-                                    const BoxConstraints(maxWidth: 200.0, minHeight: 50.0),
+                                    const BoxConstraints(maxWidth: 200.0),
                                 alignment: Alignment.center,
                                 child: const Text(
                                   "Admin",
@@ -127,7 +128,7 @@ class _RolePageState extends State<RolePage> {
                             onPressed: () async {
                               final url ='https://pages.flycricket.io/intelligent-eye/privacy.html';
                               if (await canLaunch(url)){
-                                await launch(url, forceSafariVC: false);
+                                await launch(url);
                               }
                             }),
                       ],

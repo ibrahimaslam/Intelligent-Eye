@@ -25,9 +25,6 @@ class _userLoginPageState extends State<userLogin> {
   bool _obscureText = true;
   String role = "";
 
-  userSignin(BuildContext context) async {
-
-  }
 
   @override
   Widget build(BuildContext context) {
@@ -101,6 +98,9 @@ class _userLoginPageState extends State<userLogin> {
                           } else if (val.length < 7) {
                             return "Length Must be greater than 7";
                           }
+                          // else if(val.contains(RegExp(r'[A-Z]'), 1)){
+                          //   return "Invalid Password";
+                          // }
                           return null;
                         },
                         obscureText: _obscureText,
