@@ -61,7 +61,7 @@ class _verifyEmailPageUserState extends State<verifyEmailPageUser> {
       setState(() => canResendEMail = true);
     } catch (e) {
       Fluttertoast.showToast(
-          msg: " Email not Verified",
+          msg: "Email not Verified",
           toastLength: Toast.LENGTH_SHORT,
           gravity: ToastGravity.BOTTOM,
           backgroundColor: Colors.black45,
